@@ -1,0 +1,19 @@
+# TriFront Git Ignore
+# Build artifacts (keep only latest in repo, full history in releases)
+artifacts/*.lock
+
+# Codex / IDE temp
+.codex/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Roblox Studio backups
+*.rbxlx.lock
+*.rbxl.lock

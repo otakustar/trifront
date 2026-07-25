@@ -1,0 +1,56 @@
+{
+  "asset": "Dragon Tooth Anti-Tank Obstacle v1",
+  "purpose": "Representative custom Roblox battlefield environment mesh",
+  "scaleStuds": [
+    5.0,
+    5.0,
+    7.6
+  ],
+  "pivot": "bottom-center",
+  "files": {
+    "blend": "dragon-tooth-v1.blend",
+    "fbx": "dragon-tooth-v1.fbx",
+    "obj": "dragon-tooth-v1.obj",
+    "preview": "dragon-tooth-v1-preview.png",
+    "albedo": "dragon-tooth-v1-albedo.png"
+  },
+  "geometry": {
+    "object": "DragonTooth_AntiTankObstacle",
+    "vertices": 1643,
+    "edges": 3143,
+    "polygons": 1538,
+    "triangles": 3210,
+    "materialSlots": [
+      "DragonTooth_Atlas"
+    ],
+    "dimensions": [
+      5.0,
+      5.0,
+      7.5598
+    ],
+    "localBounds": [
+      [
+        -2.5,
+        -2.5,
+        0.0
+      ],
+      [
+        2.5,
+        2.5,
+        7.5598
+      ]
+    ]
+  },
+  "robloxImport": {
+    "recommendedCollisionFidelity": "Box or Hull",
+    "recommendedRenderFidelity": "Automatic",
+    "uploadRequired": true,
+    "textureStrategy": "Single UV atlas; import the adjacent albedo PNG with the FBX",
+    "targetLayoutObjects": [
+      "LeftHedgehogBeamA",
+      "LeftHedgehogBeamB",
+      "RightHedgehogBeamA",
+      "RightHedgehogBeamB"
+    ]
+  }
+}

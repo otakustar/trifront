@@ -1,0 +1,4866 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Workspace" referent="20">
+		<Properties>
+			<float name="AirDensity">0.00120000006</float>
+			<float name="AirTurbulenceIntensity">0</float>
+			<bool name="AllowThirdPartySales">false</bool>
+			<token name="AuthorityMode">1</token>
+			<token name="AvatarUnificationMode">0</token>
+			<token name="ClientAnimatorThrottling">0</token>
+			<BinaryString name="CollisionGroupData">AQEABP////8HRGVmYXVsdA==</BinaryString>
+			<Ref name="CurrentCamera">RBX5F4E34E41AD5496B9A5C414D1E0ED7C7</Ref>
+			<double name="DistributedGameTime">0</double>
+			<token name="EnableSLIMAvatars">0</token>
+			<bool name="ExplicitAutoJoints">true</bool>
+			<bool name="FallHeightEnabled">true</bool>
+			<float name="FallenPartsDestroyHeight">-250</float>
+			<token name="FluidForces">0</token>
+			<Vector3 name="GlobalWind">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<float name="Gravity">196.199997</float>
+			<token name="IKControlConstraintSupport">0</token>
+			<token name="ImprovedAnimationConstraint">0</token>
+			<token name="ImprovedPhysicsReplication">0</token>
+			<token name="LayeredClothingCacheOptimizations">0</token>
+			<token name="LuauTypeCheckMode">0</token>
+			<token name="MeshPartHeadsAndAccessories">0</token>
+			<token name="MeshStreamingAndImprovedLods">0</token>
+			<token name="ModelStreamingBehavior">0</token>
+			<token name="NextGenerationReplication">0</token>
+			<token name="PathfindingUseImprovedSearch">0</token>
+			<token name="PhysicsSteppingMethod">0</token>
+			<token name="PlayerCharacterDestroyBehavior">0</token>
+			<token name="PlayerScriptsUseInputActionSystem">0</token>
+			<token name="PredictiveStreamingMode">0</token>
+			<token name="PrimalPhysicsSolver">0</token>
+			<token name="RejectCharacterDeletions">0</token>
+			<token name="RenderingCacheOptimizations">0</token>
+			<token name="ReplicateInstanceDestroySetting">0</token>
+			<token name="Retargeting">0</token>
+			<token name="SandboxedInstanceMode">0</token>
+			<token name="SignalBehavior2">0</token>
+			<token name="StreamOutBehavior">0</token>
+			<bool name="StreamingEnabled">true</bool>
+			<token name="StreamingIntegrityMode">0</token>
+			<int name="StreamingMinRadius">64</int>
+			<int name="StreamingTargetRadius">1024</int>
+			<bool name="TerrainWeldsFixed">true</bool>
+			<token name="TouchEventsUseCollisionGroups">0</token>
+			<bool name="TouchesUseCollisionGroups">false</bool>
+			<token name="UseFixedSimulation">0</token>
+			<token name="UseNewLuauTypeSolver">1</token>
+			<token name="ValidateEnabledProximityPrompt">0</token>
+			<token name="LevelOfDetail">0</token>
+			<CoordinateFrame name="ModelMeshCFrame">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<Vector3 name="ModelMeshSize">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+			</Vector3>
+			<token name="ModelStreamingMode">0</token>
+			<bool name="NeedsPivotMigration">false</bool>
+			<Ref name="PrimaryPart">null</Ref>
+			<float name="ScaleFactor">1</float>
+			<SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<OptionalCoordinateFrame name="WorldPivotData"></OptionalCoordinateFrame>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Workspace</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000002</UniqueId>
+		</Properties>
+		<Item class="Camera" referent="RBX5F4E34E41AD5496B9A5C414D1E0ED7C7">
+			<Properties>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>20</Y>
+					<Z>20</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>-0</R02>
+					<R10>-0</R10>
+					<R11>0.780868828</R11>
+					<R12>0.624695063</R12>
+					<R20>0</R20>
+					<R21>-0.624695063</R21>
+					<R22>0.780868828</R22>
+				</CoordinateFrame>
+				<Ref name="CameraSubject">null</Ref>
+				<token name="CameraType">0</token>
+				<float name="FieldOfView">70</float>
+				<token name="FieldOfViewMode">0</token>
+				<CoordinateFrame name="Focus">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>-5</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="HeadLocked">true</bool>
+				<float name="HeadScale">1</float>
+				<bool name="VRTiltAndRollEnabled">false</bool>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Camera</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003aa</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="Terrain" referent="RBX2EB67E6DCE7C4125A90B198BA4715C1A">
+			<Properties>
+				<token name="AcquisitionMethod">0</token>
+				<bool name="Decoration">false</bool>
+				<float name="GrassLength">0.699999988</float>
+				<BinaryString name="MaterialColors"><![CDATA[AAAAAAAAan8/P39rf2Y/ilY+j35fi21PZmxvZbDqw8faiVpHOi4kHh4lZlw76JxKc3trhHta
+gcLgc4RKxr21zq2UlJSM]]></BinaryString>
+				<SharedString name="Materials">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<BinaryString name="PhysicsGrid">AgMAAAAAAAAAAAAAAAA=</BinaryString>
+				<BinaryString name="SmoothGrid">AQU=</BinaryString>
+				<bool name="SmoothVoxelsUpgraded">false</bool>
+				<Color3 name="WaterColor">
+					<R>0.0500000007</R>
+					<G>0.330000013</G>
+					<B>0.360000014</B>
+				</Color3>
+				<float name="WaterReflectance">1</float>
+				<float name="WaterTransparency">0.300000012</float>
+				<float name="WaterWaveSize">0.150000006</float>
+				<float name="WaterWaveSpeed">10</float>
+				<bool name="Anchored">true</bool>
+				<bool name="AudioCanCollide">true</bool>
+				<float name="BackParamA">-0.5</float>
+				<float name="BackParamB">0.5</float>
+				<token name="BackSurface">0</token>
+				<token name="BackSurfaceInput">0</token>
+				<float name="BottomParamA">-0.5</float>
+				<float name="BottomParamB">0.5</float>
+				<token name="BottomSurface">4</token>
+				<token name="BottomSurfaceInput">0</token>
+				<CoordinateFrame name="CFrame">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<bool name="CanCollide">true</bool>
+				<bool name="CanQuery">true</bool>
+				<bool name="CanTouch">true</bool>
+				<bool name="CastShadow">true</bool>
+				<string name="CollisionGroup">Default</string>
+				<int name="CollisionGroupId">0</int>
+				<Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+				<PhysicalProperties name="CustomPhysicalProperties">
+					<CustomPhysics>false</CustomPhysics>
+				</PhysicalProperties>
+				<bool name="EnableFluidForces">true</bool>
+				<float name="FrontParamA">-0.5</float>
+				<float name="FrontParamB">0.5</float>
+				<token name="FrontSurface">0</token>
+				<token name="FrontSurfaceInput">0</token>
+				<float name="LeftParamA">-0.5</float>
+				<float name="LeftParamB">0.5</float>
+				<token name="LeftSurface">0</token>
+				<token name="LeftSurfaceInput">0</token>
+				<bool name="Locked">true</bool>
+				<bool name="Massless">false</bool>
+				<token name="Material">256</token>
+				<string name="MaterialVariantSerialized"></string>
+				<CoordinateFrame name="PivotOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+					<R00>1</R00>
+					<R01>0</R01>
+					<R02>0</R02>
+					<R10>0</R10>
+					<R11>1</R11>
+					<R12>0</R12>
+					<R20>0</R20>
+					<R21>0</R21>
+					<R22>1</R22>
+				</CoordinateFrame>
+				<float name="Reflectance">0</float>
+				<float name="RightParamA">-0.5</float>
+				<float name="RightParamB">0.5</float>
+				<token name="RightSurface">0</token>
+				<token name="RightSurfaceInput">0</token>
+				<int name="RootPriority">0</int>
+				<Vector3 name="RotVelocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="TopParamA">-0.5</float>
+				<float name="TopParamB">0.5</float>
+				<token name="TopSurface">3</token>
+				<token name="TopSurfaceInput">0</token>
+				<float name="Transparency">0</float>
+				<Vector3 name="Velocity">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<Vector3 name="size">
+					<X>2044</X>
+					<Y>252</Y>
+					<Z>2044</Z>
+				</Vector3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Terrain</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003dd</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="TimerService" referent="RBXFD9552A00CEC4AB2853C020C4FD0FF88">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TimerService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000347</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CollectionService" referent="RBX4902535D7923410C92D541D0F891FC08">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CollectionService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000348</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="SoundService" referent="RBXF439B40D3B6D4DE98D751EF08E6973F0">
+		<Properties>
+			<bool name="AcousticSimulationEnabled">false</bool>
+			<token name="AmbientReverb">0</token>
+			<token name="AudioApiByDefault">0</token>
+			<token name="CharacterSoundsUseNewApi">0</token>
+			<token name="DefaultListenerLocation">0</token>
+			<bool name="DiffractionEnabled">true</bool>
+			<float name="DistanceFactor">3.32999992</float>
+			<float name="DopplerScale">1</float>
+			<bool name="IsNewExpForAudioApiByDefault">false</bool>
+			<CoordinateFrame name="ListenerCFrame">
+				<X>0</X>
+				<Y>0</Y>
+				<Z>0</Z>
+				<R00>1</R00>
+				<R01>0</R01>
+				<R02>0</R02>
+				<R10>0</R10>
+				<R11>1</R11>
+				<R12>0</R12>
+				<R20>0</R20>
+				<R21>0</R21>
+				<R22>1</R22>
+			</CoordinateFrame>
+			<Ref name="ListenerObject">null</Ref>
+			<token name="ListenerType">0</token>
+			<bool name="OcclusionEnabled">true</bool>
+			<bool name="RespectFilteringEnabled">false</bool>
+			<bool name="ReverbEnabled">true</bool>
+			<float name="RolloffScale">1</float>
+			<token name="VolumetricAudio">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">SoundService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000349</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoCaptureService" referent="RBX005FB34B0A474564B005E16DF3C44C52">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoCaptureService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000355</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="NonReplicatedCSGDictionaryService" referent="RBXBC58A0B81CB149F98B77C64E552E7641">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">NonReplicatedCSGDictionaryService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000356</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CSGDictionaryService" referent="RBX2C8753BFEB82400480D0EE49BB220608">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CSGDictionaryService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000357</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Chat" referent="RBX9AABE459E32E44219B6F89DEAC3F377C">
+		<Properties>
+			<bool name="BubbleChatEnabled">false</bool>
+			<bool name="IsAutoMigrated">false</bool>
+			<bool name="LoadDefaultChat">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Chat</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000035d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Players" referent="RBXE07440407CFE46ABA8E61B765C0D15A4">
+		<Properties>
+			<bool name="BanningEnabled">true</bool>
+			<bool name="CharacterAutoLoads">true</bool>
+			<int name="MaxPlayersInternal">12</int>
+			<int name="PreferredPlayersInternal">0</int>
+			<float name="RespawnTime">5</float>
+			<bool name="UseStrafingAnimations">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Players</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000035f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedFirst" referent="RBX4075B750E0C7499881E14C8B9B2FC2C5">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedFirst</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000362</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TweenService" referent="RBXFBA850307B8F4F02B91B46CAE2DCDEEA">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TweenService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000364</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="MaterialService" referent="RBX7940E0084CC2495D9A726B8DBB5DF0C3">
+		<Properties>
+			<string name="AsphaltName">Asphalt</string>
+			<string name="BasaltName">Basalt</string>
+			<string name="BrickName">Brick</string>
+			<string name="CardboardName">Cardboard</string>
+			<string name="CarpetName">Carpet</string>
+			<string name="CeramicTilesName">CeramicTiles</string>
+			<string name="ClayRoofTilesName">ClayRoofTiles</string>
+			<string name="CobblestoneName">Cobblestone</string>
+			<string name="ConcreteName">Concrete</string>
+			<string name="CorrodedMetalName">CorrodedMetal</string>
+			<string name="CrackedLavaName">CrackedLava</string>
+			<string name="DiamondPlateName">DiamondPlate</string>
+			<string name="FabricName">Fabric</string>
+			<string name="FoilName">Foil</string>
+			<string name="GlacierName">Glacier</string>
+			<string name="GraniteName">Granite</string>
+			<string name="GrassName">Grass</string>
+			<string name="GroundName">Ground</string>
+			<string name="IceName">Ice</string>
+			<string name="LeafyGrassName">LeafyGrass</string>
+			<string name="LeatherName">Leather</string>
+			<string name="LimestoneName">Limestone</string>
+			<string name="MarbleName">Marble</string>
+			<string name="MetalName">Metal</string>
+			<string name="MudName">Mud</string>
+			<string name="PavementName">Pavement</string>
+			<string name="PebbleName">Pebble</string>
+			<string name="PlasterName">Plaster</string>
+			<string name="PlasticName">Plastic</string>
+			<string name="RockName">Rock</string>
+			<string name="RoofShinglesName">RoofShingles</string>
+			<string name="RubberName">Rubber</string>
+			<string name="SaltName">Salt</string>
+			<string name="SandName">Sand</string>
+			<string name="SandstoneName">Sandstone</string>
+			<string name="SlateName">Slate</string>
+			<string name="SmoothPlasticName">SmoothPlastic</string>
+			<string name="SnowName">Snow</string>
+			<bool name="Use2022MaterialsXml">false</bool>
+			<string name="WoodName">Wood</string>
+			<string name="WoodPlanksName">WoodPlanks</string>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">MaterialService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000365</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TextChatService" referent="RBXDDC63EBEFA27437DA531F78584651A4F">
+		<Properties>
+			<bool name="ChatTranslationFTUXShown">true</bool>
+			<bool name="ChatTranslationToggleEnabled">false</bool>
+			<token name="ChatVersion">0</token>
+			<bool name="CreateDefaultCommands">true</bool>
+			<bool name="CreateDefaultTextChannels">true</bool>
+			<token name="EnableProtectedChat">0</token>
+			<bool name="HasSeenDeprecationDialog">false</bool>
+			<bool name="IsLegacyChatDisabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TextChatService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000366</UniqueId>
+		</Properties>
+		<Item class="ChatWindowConfiguration" referent="RBXB32C236F75094614AA0D0F0B083620E7">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2999999999999999889</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<float name="HeightScale">1</float>
+				<token name="HorizontalAlignment">1</token>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">14</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<token name="VerticalAlignment">1</token>
+				<float name="WidthScale">1</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatWindowConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003df</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ChatInputBarConfiguration" referent="RBX2A0AF2FDCA544985B7C5AF2E834C68BA">
+			<Properties>
+				<bool name="AutocompleteEnabled">true</bool>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.2000000000000000111</double>
+				<bool name="Enabled">true</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<token name="KeyboardKeyCode">47</token>
+				<Color3 name="PlaceholderColor3">
+					<R>0.698039234</R>
+					<G>0.698039234</G>
+					<B>0.698039234</B>
+				</Color3>
+				<Ref name="TargetTextChannel">null</Ref>
+				<Color3 name="TextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<int64 name="TextSize">14</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">0.5</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChatInputBarConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003e0</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="BubbleChatConfiguration" referent="RBX308CB30DFC3E4448B4912DDFD9CFD69A">
+			<Properties>
+				<string name="AdorneeName">HumanoidRootPart</string>
+				<Color3 name="BackgroundColor3">
+					<R>0.980392158</R>
+					<G>0.980392158</G>
+					<B>0.980392158</B>
+				</Color3>
+				<double name="BackgroundTransparency">0.10000000000000000555</double>
+				<float name="BubbleDuration">15</float>
+				<float name="BubblesSpacing">6</float>
+				<bool name="Enabled">true</bool>
+				<token name="Font">18</token>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/GothamSSm.json</url></Family>
+					<Weight>500</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/Montserrat-Medium.ttf</url></CachedFaceId>
+				</Font>
+				<Vector3 name="LocalPlayerStudsOffset">
+					<X>0</X>
+					<Y>0</Y>
+					<Z>0</Z>
+				</Vector3>
+				<float name="MaxBubbles">3</float>
+				<float name="MaxDistance">100</float>
+				<float name="MinimizeDistance">40</float>
+				<bool name="TailVisible">true</bool>
+				<Color3 name="TextColor3">
+					<R>0.223529413</R>
+					<G>0.23137255</G>
+					<B>0.239215687</B>
+				</Color3>
+				<int64 name="TextSize">16</int64>
+				<float name="VerticalStudsOffset">0</float>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">BubbleChatConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003e1</UniqueId>
+			</Properties>
+		</Item>
+		<Item class="ChannelTabsConfiguration" referent="RBX9E3AE15E7F664D8FA22262CEC9C447A0">
+			<Properties>
+				<Color3 name="BackgroundColor3">
+					<R>0.0980392173</R>
+					<G>0.105882354</G>
+					<B>0.113725491</B>
+				</Color3>
+				<double name="BackgroundTransparency">0</double>
+				<bool name="Enabled">false</bool>
+				<Font name="FontFace">
+					<Family><url>rbxasset://fonts/families/BuilderSans.json</url></Family>
+					<Weight>700</Weight>
+					<Style>Normal</Style>
+					<CachedFaceId><url>rbxasset://fonts/BuilderSans-Bold.otf</url></CachedFaceId>
+				</Font>
+				<Color3 name="HoverBackgroundColor3">
+					<R>0.490196079</R>
+					<G>0.490196079</G>
+					<B>0.490196079</B>
+				</Color3>
+				<Color3 name="SelectedTabTextColor3">
+					<R>1</R>
+					<G>1</G>
+					<B>1</B>
+				</Color3>
+				<Color3 name="TextColor3">
+					<R>0.686274529</R>
+					<G>0.686274529</G>
+					<B>0.686274529</B>
+				</Color3>
+				<int64 name="TextSize">18</int64>
+				<Color3 name="TextStrokeColor3">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<double name="TextStrokeTransparency">1</double>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">ChannelTabsConfiguration</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003e2</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="PermissionsService" referent="RBXFC7712FBC31B41378B5706201DA01C32">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PermissionsService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000368</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PlayerEmulatorService" referent="RBXCFB624F71CCF4199BECD146E85EF8707">
+		<Properties>
+			<bool name="CustomPoliciesEnabled">false</bool>
+			<string name="EmulatedCountryCode"></string>
+			<string name="EmulatedGameLocale"></string>
+			<bool name="PlayerEmulationEnabled">false</bool>
+			<bool name="PseudolocalizationEnabled">false</bool>
+			<BinaryString name="SerializedEmulatedPolicyInfo"></BinaryString>
+			<int name="TextElongationFactor">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PlayerEmulatorService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000369</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StudioData" referent="RBX9A33B09CF0734D24B8D20F6EAC4EA5D1">
+		<Properties>
+			<bool name="EnableScriptCollabByDefaultOnLoad">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StudioData</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000036c</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StarterPlayer" referent="15">
+		<Properties>
+			<bool name="AllowCustomAnimations">true</bool>
+			<bool name="AutoJumpEnabled">true</bool>
+			<token name="AvatarJointUpgrade_SerializedRollout">0</token>
+			<float name="CameraMaxZoomDistance">400</float>
+			<float name="CameraMinZoomDistance">0.5</float>
+			<token name="CameraMode">0</token>
+			<bool name="CharacterBreakJointsOnDeath">true</bool>
+			<float name="CharacterJumpHeight">7.19999981</float>
+			<float name="CharacterJumpPower">50</float>
+			<float name="CharacterMaxSlopeAngle">89</float>
+			<bool name="CharacterUseJumpPower">true</bool>
+			<float name="CharacterWalkSpeed">16</float>
+			<bool name="ClassicDeath">true</bool>
+			<bool name="CreateDefaultPlayerModule">true</bool>
+			<token name="DevCameraOcclusionMode">0</token>
+			<token name="DevComputerCameraMovementMode">0</token>
+			<token name="DevComputerMovementMode">0</token>
+			<token name="DevTouchCameraMovementMode">0</token>
+			<token name="DevTouchMovementMode">0</token>
+			<token name="EnableDynamicHeads">0</token>
+			<bool name="EnableMouseLockOption">true</bool>
+			<int64 name="GameSettingsAssetIDFace">0</int64>
+			<int64 name="GameSettingsAssetIDHead">0</int64>
+			<int64 name="GameSettingsAssetIDLeftArm">0</int64>
+			<int64 name="GameSettingsAssetIDLeftLeg">0</int64>
+			<int64 name="GameSettingsAssetIDPants">0</int64>
+			<int64 name="GameSettingsAssetIDRightArm">0</int64>
+			<int64 name="GameSettingsAssetIDRightLeg">0</int64>
+			<int64 name="GameSettingsAssetIDShirt">0</int64>
+			<int64 name="GameSettingsAssetIDTeeShirt">0</int64>
+			<int64 name="GameSettingsAssetIDTorso">0</int64>
+			<token name="GameSettingsAvatar">1</token>
+			<token name="GameSettingsR15Collision">0</token>
+			<NumberRange name="GameSettingsScaleRangeBodyType">0 1 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeHead">0.95 1 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeHeight">0.9 1.05 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeProportion">0 1 </NumberRange>
+			<NumberRange name="GameSettingsScaleRangeWidth">0.7 1 </NumberRange>
+			<float name="HealthDisplayDistance">100</float>
+			<bool name="LoadCharacterAppearance">true</bool>
+			<token name="LoadCharacterLayeredClothing">0</token>
+			<token name="LuaCharacterController">0</token>
+			<float name="NameDisplayDistance">100</float>
+			<int name="PlayerModuleStatus">0</int>
+			<bool name="UserEmotesEnabled">true</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPlayer</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000036e</UniqueId>
+		</Properties>
+		<Item class="StarterPlayerScripts" referent="16">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterPlayerScripts</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003d7</UniqueId>
+			</Properties>
+			<Item class="Folder" referent="17">
+				<Properties>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Client</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003d8</UniqueId>
+				</Properties>
+				<Item class="LocalScript" referent="18">
+					<Properties>
+						<ProtectedString name="Source"><![CDATA[--!strict
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+local StarterGui = game:GetService("StarterGui")
+local Debris = game:GetService("Debris")
+
+local player = Players.LocalPlayer
+local camera = workspace.CurrentCamera
+local Config = require(ReplicatedStorage:WaitForChild("Shared"):WaitForChild("GameConfig"))
+local remotesFolder = ReplicatedStorage:WaitForChild("Remotes")
+local gameState = ReplicatedStorage:WaitForChild("GameState")
+local basesState = gameState:WaitForChild("Bases")
+
+local remotes = {}
+for _, remoteName in Config.RemoteNames do
+	remotes[remoteName] = remotesFolder:WaitForChild(remoteName)
+end
+
+pcall(function()
+	StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.Health, false)
+end)
+
+local function makeLabel(parent, name, size, position, text, textSize, alignment)
+	local label = Instance.new("TextLabel")
+	label.Name = name
+	label.Size = size
+	label.Position = position
+	label.BackgroundTransparency = 1
+	label.BorderSizePixel = 0
+	label.Font = Enum.Font.GothamBold
+	label.Text = text
+	label.TextColor3 = Color3.fromRGB(240, 243, 248)
+	label.TextSize = textSize
+	label.TextXAlignment = alignment or Enum.TextXAlignment.Center
+	label.Parent = parent
+	return label
+end
+
+local function addCorner(instance, radius)
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, radius)
+	corner.Parent = instance
+end
+
+local function addStroke(instance, color, thickness, transparency)
+	local stroke = Instance.new("UIStroke")
+	stroke.Color = color
+	stroke.Thickness = thickness
+	stroke.Transparency = transparency or 0
+	stroke.Parent = instance
+end
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "TriFrontHUD"
+gui.IgnoreGuiInset = false
+gui.ResetOnSpawn = false
+gui.DisplayOrder = 10
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local topBar = Instance.new("Frame")
+topBar.Name = "TopBar"
+topBar.AnchorPoint = Vector2.new(0.5, 0)
+topBar.Position = UDim2.new(0.5, 0, 0, 12)
+topBar.Size = UDim2.fromOffset(680, 86)
+topBar.BackgroundColor3 = Color3.fromRGB(10, 14, 21)
+topBar.BackgroundTransparency = 0.16
+topBar.BorderSizePixel = 0
+topBar.Parent = gui
+addCorner(topBar, 10)
+addStroke(topBar, Color3.fromRGB(120, 130, 148), 1, 0.58)
+
+local titleLabel = makeLabel(topBar, "Title", UDim2.fromOffset(180, 28), UDim2.fromOffset(14, 8), Config.GameName, 21, Enum.TextXAlignment.Left)
+titleLabel.TextColor3 = Color3.fromRGB(232, 194, 81)
+local teamLabel = makeLabel(topBar, "Team", UDim2.fromOffset(245, 26), UDim2.new(1, -259, 0, 8), "正在分配军团", 16, Enum.TextXAlignment.Right)
+local roundLabel = makeLabel(topBar, "Round", UDim2.fromOffset(180, 22), UDim2.fromOffset(14, 34), "ROUND 1", 13, Enum.TextXAlignment.Left)
+roundLabel.TextColor3 = Color3.fromRGB(166, 175, 190)
+
+local baseStrip = Instance.new("Frame")
+baseStrip.Name = "BaseStrip"
+baseStrip.AnchorPoint = Vector2.new(0.5, 0)
+baseStrip.Position = UDim2.new(0.5, 0, 0, 35)
+baseStrip.Size = UDim2.fromOffset(430, 43)
+baseStrip.BackgroundTransparency = 1
+baseStrip.Parent = topBar
+
+local baseLayout = Instance.new("UIListLayout")
+baseLayout.FillDirection = Enum.FillDirection.Horizontal
+baseLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+baseLayout.Padding = UDim.new(0, 8)
+baseLayout.Parent = baseStrip
+
+local baseWidgets = {}
+for _, baseData in Config.Bases do
+	local card = Instance.new("Frame")
+	card.Name = baseData.Id
+	card.Size = UDim2.fromOffset(132, 42)
+	card.BackgroundColor3 = Color3.fromRGB(34, 38, 46)
+	card.BackgroundTransparency = 0.08
+	card.BorderSizePixel = 0
+	card.Parent = baseStrip
+	addCorner(card, 7)
+
+	local ownerBar = Instance.new("Frame")
+	ownerBar.Name = "OwnerBar"
+	ownerBar.Size = UDim2.new(1, 0, 0, 4)
+	ownerBar.BackgroundColor3 = Color3.fromRGB(150, 150, 150)
+	ownerBar.BorderSizePixel = 0
+	ownerBar.Parent = card
+	addCorner(ownerBar, 7)
+
+	local label = makeLabel(card, "Label", UDim2.new(1, -8, 1, -7), UDim2.fromOffset(4, 5), baseData.Id, 12)
+	label.TextWrapped = true
+
+	local progress = Instance.new("Frame")
+	progress.Name = "Progress"
+	progress.AnchorPoint = Vector2.new(0, 1)
+	progress.Position = UDim2.new(0, 0, 1, 0)
+	progress.Size = UDim2.new(0, 0, 0, 4)
+	progress.BackgroundColor3 = Color3.new(1, 1, 1)
+	progress.BorderSizePixel = 0
+	progress.Parent = card
+	addCorner(progress, 7)
+
+	baseWidgets[baseData.Id] = {
+		Card = card,
+		OwnerBar = ownerBar,
+		Label = label,
+		Progress = progress,
+	}
+end
+
+local statusPanel = Instance.new("Frame")
+statusPanel.Name = "StatusPanel"
+statusPanel.AnchorPoint = Vector2.new(0, 1)
+statusPanel.Position = UDim2.new(0, 20, 1, -20)
+statusPanel.Size = UDim2.fromOffset(280, 92)
+statusPanel.BackgroundColor3 = Color3.fromRGB(10, 14, 21)
+statusPanel.BackgroundTransparency = 0.17
+statusPanel.BorderSizePixel = 0
+statusPanel.Parent = gui
+addCorner(statusPanel, 9)
+
+local healthLabel = makeLabel(statusPanel, "Health", UDim2.new(1, -20, 0, 34), UDim2.fromOffset(10, 7), "生命 100", 22, Enum.TextXAlignment.Left)
+local scoreLabel = makeLabel(statusPanel, "Score", UDim2.new(1, -20, 0, 24), UDim2.fromOffset(10, 40), "击杀 0  /  阵亡 0", 14, Enum.TextXAlignment.Left)
+scoreLabel.TextColor3 = Color3.fromRGB(180, 188, 201)
+local objectiveLabel = makeLabel(statusPanel, "Objective", UDim2.new(1, -20, 0, 20), UDim2.fromOffset(10, 65), "目标：控制三座基地", 12, Enum.TextXAlignment.Left)
+objectiveLabel.TextColor3 = Color3.fromRGB(232, 194, 81)
+
+local ammoPanel = Instance.new("Frame")
+ammoPanel.Name = "AmmoPanel"
+ammoPanel.AnchorPoint = Vector2.new(1, 1)
+ammoPanel.Position = UDim2.new(1, -20, 1, -20)
+ammoPanel.Size = UDim2.fromOffset(260, 92)
+ammoPanel.BackgroundColor3 = Color3.fromRGB(10, 14, 21)
+ammoPanel.BackgroundTransparency = 0.17
+ammoPanel.BorderSizePixel = 0
+ammoPanel.Parent = gui
+addCorner(ammoPanel, 9)
+
+local ammoLabel = makeLabel(ammoPanel, "Ammo", UDim2.new(1, -20, 0, 42), UDim2.fromOffset(10, 5), "30 / 30", 30, Enum.TextXAlignment.Right)
+local vehicleLabel = makeLabel(ammoPanel, "Vehicle", UDim2.new(1, -20, 0, 24), UDim2.fromOffset(10, 45), "步枪", 14, Enum.TextXAlignment.Right)
+vehicleLabel.TextColor3 = Color3.fromRGB(180, 188, 201)
+local controlLabel = makeLabel(ammoPanel, "Controls", UDim2.new(1, -20, 0, 19), UDim2.fromOffset(10, 68), "左键射击  ·  R 换弹", 11, Enum.TextXAlignment.Right)
+controlLabel.TextColor3 = Color3.fromRGB(142, 151, 165)
+
+local announcement = makeLabel(gui, "Announcement", UDim2.new(0.7, 0, 0, 64), UDim2.new(0.15, 0, 0.36, 0), "", 29)
+announcement.BackgroundColor3 = Color3.fromRGB(8, 11, 17)
+announcement.BackgroundTransparency = 1
+announcement.TextTransparency = 1
+announcement.TextWrapped = true
+announcement.ZIndex = 8
+addCorner(announcement, 10)
+
+local crosshair = Instance.new("Frame")
+crosshair.Name = "Crosshair"
+crosshair.AnchorPoint = Vector2.new(0.5, 0.5)
+crosshair.Position = UDim2.fromScale(0.5, 0.5)
+crosshair.Size = UDim2.fromOffset(34, 34)
+crosshair.BackgroundTransparency = 1
+crosshair.Parent = gui
+
+local crosshairParts = {}
+local crosshairSpecs = {
+	{ UDim2.fromOffset(14, 2), UDim2.fromOffset(0, 16) },
+	{ UDim2.fromOffset(14, 2), UDim2.fromOffset(20, 16) },
+	{ UDim2.fromOffset(2, 14), UDim2.fromOffset(16, 0) },
+	{ UDim2.fromOffset(2, 14), UDim2.fromOffset(16, 20) },
+}
+for index, spec in crosshairSpecs do
+	local line = Instance.new("Frame")
+	line.Name = "Line" .. index
+	line.Size = spec[1]
+	line.Position = spec[2]
+	line.BackgroundColor3 = Color3.fromRGB(245, 245, 245)
+	line.BorderSizePixel = 0
+	line.Parent = crosshair
+	table.insert(crosshairParts, line)
+end
+
+local currentHumanoid = nil
+local currentVehicle = nil
+local currentVehicleType = nil
+local mouseHeld = false
+local lastLocalFireAt = 0
+local lastAimSentAt = 0
+local cameraYaw = 0
+local cameraPitch = 0
+local aimDirection = Vector3.new(0, 0, -1)
+local announcementToken = 0
+
+local function teamColor(teamId)
+	local data = Config.TeamById[teamId]
+	return data and data.Color or Color3.fromRGB(160, 165, 175)
+end
+
+local function updateTeam()
+	local teamId = player:GetAttribute("FactionId")
+	local data = Config.TeamById[teamId]
+	if data then
+		teamLabel.Text = data.Name
+		teamLabel.TextColor3 = data.Color
+	else
+		teamLabel.Text = "正在分配军团"
+		teamLabel.TextColor3 = Color3.fromRGB(220, 220, 220)
+	end
+end
+
+local function updateScore()
+	scoreLabel.Text = string.format("击杀 %d  /  阵亡 %d", player:GetAttribute("Kills") or 0, player:GetAttribute("Deaths") or 0)
+end
+
+local function updateAmmo()
+	if currentVehicle then
+		local health = currentVehicle:GetAttribute("Health") or 0
+		local maxHealth = currentVehicle:GetAttribute("MaxHealth") or 0
+		ammoLabel.Text = string.format("%d / %d HP", math.floor(health + 0.5), math.floor(maxHealth + 0.5))
+		vehicleLabel.Text = currentVehicleType == "Tank" and "坦克主炮" or "战斗机机炮"
+		controlLabel.Text = "左键开火  ·  X 离开载具"
+	else
+		local ammo = player:GetAttribute("Ammo") or 0
+		local maxAmmo = player:GetAttribute("MaxAmmo") or Config.Weapon.MagazineSize
+		if player:GetAttribute("Reloading") then
+			ammoLabel.Text = "换弹中…"
+		else
+			ammoLabel.Text = string.format("%d / %d", ammo, maxAmmo)
+		end
+		vehicleLabel.Text = "制式步枪"
+		controlLabel.Text = "左键射击  ·  R 换弹"
+	end
+end
+
+local function updateHealth()
+	local health = currentHumanoid and currentHumanoid.Health or 0
+	healthLabel.Text = string.format("生命 %d", math.max(0, math.floor(health + 0.5)))
+	local ratio = if currentHumanoid and currentHumanoid.MaxHealth > 0 then health / currentHumanoid.MaxHealth else 0
+	healthLabel.TextColor3 = if ratio < 0.3 then Color3.fromRGB(244, 76, 76) else Color3.fromRGB(240, 243, 248)
+end
+
+local function updateBase(baseId)
+	local stateFolder = basesState:FindFirstChild(baseId)
+	local widget = baseWidgets[baseId]
+	if not stateFolder or not widget then
+		return
+	end
+
+	local ownerId = stateFolder:GetAttribute("OwnerTeamId") or 0
+	local captureId = stateFolder:GetAttribute("CaptureTeamId") or 0
+	local progress = stateFolder:GetAttribute("CaptureProgress") or 0
+	local contested = stateFolder:GetAttribute("Contested") == true
+	local ownerData = Config.TeamById[ownerId]
+	widget.OwnerBar.BackgroundColor3 = teamColor(ownerId)
+	widget.Progress.BackgroundColor3 = teamColor(captureId)
+	widget.Progress.Size = UDim2.new(math.clamp(progress / 100, 0, 1), 0, 0, 4)
+
+	if contested then
+		widget.Label.Text = baseId .. "\n争夺中"
+		widget.Label.TextColor3 = Color3.fromRGB(245, 204, 76)
+	elseif progress > 0 then
+		widget.Label.Text = string.format("%s\n占领 %d%%", baseId, progress)
+		widget.Label.TextColor3 = teamColor(captureId)
+	else
+		widget.Label.Text = baseId .. "\n" .. (ownerData and ownerData.Name or "中立")
+		widget.Label.TextColor3 = Color3.fromRGB(236, 239, 244)
+	end
+end
+
+local function updateRound()
+	local roundNumber = gameState:GetAttribute("RoundNumber") or 1
+	local phase = gameState:GetAttribute("RoundPhase") or "Active"
+	roundLabel.Text = string.format("ROUND %d  ·  %s", roundNumber, phase == "Active" and "作战中" or (phase == "Victory" and "胜利" or "重置中"))
+end
+
+local function showAnnouncement(message, duration)
+	announcementToken += 1
+	local token = announcementToken
+	announcement.Text = tostring(message)
+	announcement.TextTransparency = 0
+	announcement.BackgroundTransparency = 0.18
+	task.delay(duration or 3, function()
+		if token == announcementToken then
+			announcement.TextTransparency = 1
+			announcement.BackgroundTransparency = 1
+		end
+	end)
+end
+
+local function findVehicleModel(seat)
+	local current = seat
+	while current and current ~= workspace do
+		if current:IsA("Model") and typeof(current:GetAttribute("VehicleId")) == "string" then
+			return current
+		end
+		current = current.Parent
+	end
+	return nil
+end
+
+local function setFootCamera()
+	currentVehicle = nil
+	currentVehicleType = nil
+	player.CameraMode = Enum.CameraMode.LockFirstPerson
+	camera.CameraType = Enum.CameraType.Custom
+	if currentHumanoid then
+		camera.CameraSubject = currentHumanoid
+	end
+	UserInputService.MouseBehavior = Enum.MouseBehavior.Default
+	UserInputService.MouseIconEnabled = true
+	updateAmmo()
+end
+
+local function setVehicleCamera(vehicleModel)
+	currentVehicle = vehicleModel
+	currentVehicleType = vehicleModel:GetAttribute("VehicleType")
+	player.CameraMode = Enum.CameraMode.Classic
+	camera.CameraType = Enum.CameraType.Scriptable
+	UserInputService.MouseBehavior = Enum.MouseBehavior.LockCenter
+	UserInputService.MouseIconEnabled = false
+
+	local look = vehicleModel:GetPivot().LookVector
+	cameraYaw = math.atan2(-look.X, -look.Z)
+	cameraPitch = math.asin(math.clamp(look.Y, -1, 1))
+	aimDirection = look
+	updateAmmo()
+end
+
+local function bindCharacter(character)
+	local humanoid = character:WaitForChild("Humanoid", 8)
+	if not humanoid or not humanoid:IsA("Humanoid") then
+		return
+	end
+	currentHumanoid = humanoid
+	setFootCamera()
+	humanoid.HealthChanged:Connect(updateHealth)
+	humanoid.Seated:Connect(function(active, seat)
+		if active and seat and typeof(seat:GetAttribute("VehicleId")) == "string" then
+			local model = findVehicleModel(seat)
+			if model then
+				setVehicleCamera(model)
+			end
+		else
+			setFootCamera()
+		end
+	end)
+	updateHealth()
+end
+
+local function flashCrosshair(killed)
+	local color = if killed then Color3.fromRGB(255, 205, 67) else Color3.fromRGB(244, 75, 75)
+	for _, line in crosshairParts do
+		line.BackgroundColor3 = color
+	end
+	task.delay(0.12, function()
+		for _, line in crosshairParts do
+			line.BackgroundColor3 = Color3.fromRGB(245, 245, 245)
+		end
+	end)
+end
+
+local function createTracer(origin, hitPosition, teamId, weaponType)
+	if typeof(origin) ~= "Vector3" or typeof(hitPosition) ~= "Vector3" then
+		return
+	end
+	local distance = (hitPosition - origin).Magnitude
+	if distance <= 0.1 then
+		return
+	end
+	local tracer = Instance.new("Part")
+	tracer.Name = "Tracer"
+	tracer.Anchored = true
+	tracer.CanCollide = false
+	tracer.CanTouch = false
+	tracer.CanQuery = false
+	tracer.Material = Enum.Material.Neon
+	tracer.Color = weaponType == "Tank" and Color3.fromRGB(255, 181, 68) or teamColor(teamId)
+	local thickness = weaponType == "Tank" and 0.35 or (weaponType == "Jet" and 0.18 or 0.08)
+	tracer.Size = Vector3.new(thickness, thickness, distance)
+	tracer.CFrame = CFrame.lookAt((origin + hitPosition) / 2, hitPosition)
+	tracer.Parent = workspace
+	Debris:AddItem(tracer, weaponType == "Tank" and 0.16 or 0.08)
+end
+
+local function fireCurrentWeapon()
+	local now = os.clock()
+	if currentVehicle then
+		local interval = if currentVehicleType == "Tank" then Config.Vehicles.Tank.FireInterval else Config.Vehicles.Jet.FireInterval
+		if now - lastLocalFireAt >= interval then
+			lastLocalFireAt = now
+			remotes.VehicleFire:FireServer(aimDirection)
+		end
+	else
+		if now - lastLocalFireAt >= Config.Weapon.FireInterval then
+			lastLocalFireAt = now
+			local ammo = player:GetAttribute("Ammo") or 0
+			if ammo > 0 then
+				remotes.FireWeapon:FireServer(camera.CFrame.LookVector)
+			elseif player:GetAttribute("Reloading") ~= true then
+				remotes.ReloadWeapon:FireServer()
+			end
+		end
+	end
+end
+
+UserInputService.InputBegan:Connect(function(input, gameProcessed)
+	if gameProcessed then
+		return
+	end
+	if input.UserInputType == Enum.UserInputType.MouseButton1 then
+		mouseHeld = true
+		fireCurrentWeapon()
+	elseif input.KeyCode == Enum.KeyCode.R and not currentVehicle then
+		remotes.ReloadWeapon:FireServer()
+	elseif input.KeyCode == Enum.KeyCode.X and currentVehicle and currentHumanoid then
+		remotes.ExitVehicle:FireServer()
+		currentHumanoid.Sit = false
+	end
+end)
+
+UserInputService.InputEnded:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseButton1 then
+		mouseHeld = false
+	end
+end)
+
+UserInputService.InputChanged:Connect(function(input)
+	if currentVehicle and input.UserInputType == Enum.UserInputType.MouseMovement then
+		cameraYaw -= input.Delta.X * 0.0026
+		cameraPitch = math.clamp(cameraPitch - input.Delta.Y * 0.0026, -1.05, 1.05)
+	end
+end)
+
+RunService.RenderStepped:Connect(function()
+	if currentVehicle and currentVehicle.Parent then
+		aimDirection = CFrame.fromOrientation(cameraPitch, cameraYaw, 0).LookVector
+		local pivot = currentVehicle:GetPivot()
+		local target = pivot.Position + Vector3.new(0, currentVehicleType == "Tank" and 4 or 2, 0)
+		local cameraPosition
+		if currentVehicleType == "Tank" then
+			local flatAim = Vector3.new(aimDirection.X, 0, aimDirection.Z)
+			if flatAim.Magnitude < 0.1 then
+				flatAim = Vector3.new(pivot.LookVector.X, 0, pivot.LookVector.Z)
+			end
+			cameraPosition = target - flatAim.Unit * 28 + Vector3.new(0, 9, 0)
+		else
+			cameraPosition = target - pivot.LookVector * 43 + Vector3.new(0, 12, 0)
+		end
+		camera.CFrame = CFrame.lookAt(cameraPosition, target + aimDirection * 90)
+
+		local automationOwnsInput = RunService:IsStudio()
+			and ReplicatedStorage:FindFirstChild("MultiplayerTest") ~= nil
+			and player:GetAttribute("StudioAutomationInput") == true
+		local now = os.clock()
+		if not automationOwnsInput and now - lastAimSentAt >= 0.08 then
+			lastAimSentAt = now
+			local throttle = 0
+			if UserInputService:IsKeyDown(Enum.KeyCode.W) or UserInputService:IsKeyDown(Enum.KeyCode.Up) then
+				throttle += 1
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.S) or UserInputService:IsKeyDown(Enum.KeyCode.Down) then
+				throttle -= 1
+			end
+			local steer = 0
+			if UserInputService:IsKeyDown(Enum.KeyCode.D) or UserInputService:IsKeyDown(Enum.KeyCode.Right) then
+				steer += 1
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.A) or UserInputService:IsKeyDown(Enum.KeyCode.Left) then
+				steer -= 1
+			end
+			remotes.VehicleAim:FireServer(aimDirection, throttle, steer)
+		end
+		updateAmmo()
+	elseif currentVehicle then
+		setFootCamera()
+	end
+
+	if mouseHeld then
+		fireCurrentWeapon()
+	end
+end)
+
+remotes.ShotFX.OnClientEvent:Connect(createTracer)
+remotes.HitConfirm.OnClientEvent:Connect(flashCrosshair)
+remotes.Announcement.OnClientEvent:Connect(showAnnouncement)
+
+player:GetAttributeChangedSignal("FactionId"):Connect(updateTeam)
+player:GetAttributeChangedSignal("Kills"):Connect(updateScore)
+player:GetAttributeChangedSignal("Deaths"):Connect(updateScore)
+player:GetAttributeChangedSignal("Ammo"):Connect(updateAmmo)
+player:GetAttributeChangedSignal("MaxAmmo"):Connect(updateAmmo)
+player:GetAttributeChangedSignal("Reloading"):Connect(updateAmmo)
+
+for _, baseData in Config.Bases do
+	local stateFolder = basesState:WaitForChild(baseData.Id)
+	for _, attribute in { "OwnerTeamId", "CaptureTeamId", "CaptureProgress", "Contested" } do
+		stateFolder:GetAttributeChangedSignal(attribute):Connect(function()
+			updateBase(baseData.Id)
+		end)
+	end
+	updateBase(baseData.Id)
+end
+
+gameState:GetAttributeChangedSignal("RoundNumber"):Connect(updateRound)
+gameState:GetAttributeChangedSignal("RoundPhase"):Connect(updateRound)
+
+player.CharacterAdded:Connect(bindCharacter)
+if player.Character then
+	task.defer(bindCharacter, player.Character)
+end
+
+updateTeam()
+updateScore()
+updateAmmo()
+updateRound()
+gui:SetAttribute("Ready", true)
+]]></ProtectedString>
+						<bool name="Disabled">false</bool>
+						<Content name="LinkedSource"><null></null></Content>
+						<token name="RunContext">0</token>
+						<string name="ScriptGuid">{FEAF1BEA-2956-47A6-B1CB-15088F94E32E}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">Main</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003d9</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="LocalScript" referent="19">
+					<Properties>
+						<ProtectedString name="Source"><![CDATA[--!strict
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+
+if not RunService:IsStudio() then
+	return
+end
+
+local player = Players.LocalPlayer
+local Config = require(ReplicatedStorage:WaitForChild("Shared"):WaitForChild("GameConfig"))
+local remotes = ReplicatedStorage:WaitForChild("Remotes", 20)
+local testFolder = ReplicatedStorage:WaitForChild("MultiplayerTest", 20)
+if not remotes or not testFolder then
+	return
+end
+if testFolder:GetAttribute("Protocol") ~= "TriFrontMultiplayerSmoke" then
+	return
+end
+local nonce = testFolder:GetAttribute("Nonce")
+if typeof(nonce) ~= "string" or nonce == "" then
+	warn("[TRI-FRONT][MULTI][CLIENT_FAIL] nonce missing")
+	return
+end
+
+local commandRemote = testFolder:WaitForChild("Command", 10)
+local reportRemote = testFolder:WaitForChild("Report", 10)
+if not commandRemote or not reportRemote or not commandRemote:IsA("RemoteEvent") or not reportRemote:IsA("RemoteEvent") then
+	warn("[TRI-FRONT][MULTI][CLIENT_FAIL] test remotes missing")
+	return
+end
+
+local function waitUntil(timeoutSeconds, predicate)
+	local deadline = os.clock() + timeoutSeconds
+	while os.clock() < deadline do
+		local ok, result = pcall(predicate)
+		if ok and result then
+			return result
+		end
+		task.wait(0.1)
+	end
+	return nil
+end
+
+local function vehicleHudText()
+	local playerGui = player:FindFirstChildOfClass("PlayerGui")
+	local hud = playerGui and playerGui:FindFirstChild("TriFrontHUD")
+	local ammoPanel = hud and hud:FindFirstChild("AmmoPanel")
+	local label = ammoPanel and ammoPanel:FindFirstChild("Vehicle")
+	return if label and label:IsA("TextLabel") then label.Text else ""
+end
+
+local function executeCommand(payload)
+	local action = payload.Action
+	local data = payload.Data
+	if action == "FireRifle" then
+		if typeof(data) ~= "table" or typeof(data.Direction) ~= "Vector3" then
+			error("FireRifle direction missing")
+		end
+		local fireWeapon = remotes:FindFirstChild("FireWeapon")
+		if not fireWeapon or not fireWeapon:IsA("RemoteEvent") then
+			error("FireWeapon remote missing")
+		end
+		fireWeapon:FireServer(data.Direction)
+		return {}
+	elseif action == "DriveVehicle" then
+		if typeof(data) ~= "table" or typeof(data.Direction) ~= "Vector3" then
+			error("DriveVehicle payload invalid")
+		end
+		local vehicleAim = remotes:FindFirstChild("VehicleAim")
+		if not vehicleAim or not vehicleAim:IsA("RemoteEvent") then
+			error("VehicleAim remote missing")
+		end
+		local duration = math.clamp(tonumber(data.Duration) or 1, 0.2, 2.5)
+		local throttle = math.clamp(tonumber(data.Throttle) or 0, -1, 1)
+		local steer = math.clamp(tonumber(data.Steer) or 0, -1, 1)
+		local deadline = os.clock() + duration
+		while os.clock() < deadline do
+			vehicleAim:FireServer(data.Direction.Unit, throttle, steer)
+			task.wait(0.05)
+		end
+		vehicleAim:FireServer(data.Direction.Unit, 0, 0)
+		local text = vehicleHudText()
+		return {
+			VehicleHudText = text,
+			VehicleHudReady = text ~= "" and text ~= "制式步枪",
+		}
+	elseif action == "FireVehicle" then
+		if typeof(data) ~= "table"
+			or typeof(data.Direction) ~= "Vector3"
+			or data.Direction.Magnitude < 0.8
+			or typeof(data.WeaponType) ~= "string"
+		then
+			error("FireVehicle payload invalid")
+		end
+		local vehicleFire = remotes:FindFirstChild("VehicleFire")
+		local shotFx = remotes:FindFirstChild("ShotFX")
+		local hitConfirm = remotes:FindFirstChild("HitConfirm")
+		if not vehicleFire or not vehicleFire:IsA("RemoteEvent") then
+			error("VehicleFire remote missing")
+		end
+		if not shotFx or not shotFx:IsA("RemoteEvent") or not hitConfirm or not hitConfirm:IsA("RemoteEvent") then
+			error("Vehicle weapon feedback remotes missing")
+		end
+
+		local shotFxCount = 0
+		local hitConfirmCount = 0
+		local killed = false
+		local shotConnection = shotFx.OnClientEvent:Connect(function(_origin, _hitPosition, _teamId, weaponType)
+			if weaponType == data.WeaponType then
+				shotFxCount += 1
+			end
+		end)
+		local hitConnection = hitConfirm.OnClientEvent:Connect(function(didKill)
+			hitConfirmCount += 1
+			killed = killed or didKill == true
+		end)
+
+		local shots = math.clamp(math.floor(tonumber(data.Shots) or 1), 1, 4)
+		local spacing = math.clamp(tonumber(data.Spacing) or 0, 0, 1)
+		for index = 1, shots do
+			vehicleFire:FireServer(data.Direction.Unit)
+			if spacing > 0 and index < shots then
+				task.wait(spacing)
+			end
+		end
+		local cooldownRetrySeconds = math.clamp(tonumber(data.CooldownRetrySeconds) or 0, 0, 3)
+		if cooldownRetrySeconds > 0 then
+			task.wait(cooldownRetrySeconds)
+			vehicleFire:FireServer(data.Direction.Unit)
+		end
+		task.wait(math.clamp(tonumber(data.ObserveSeconds) or 0.45, 0.2, 2))
+		shotConnection:Disconnect()
+		hitConnection:Disconnect()
+		return {
+			ShotFXCount = shotFxCount,
+			HitConfirmCount = hitConfirmCount,
+			Killed = killed,
+		}
+	elseif action == "ExitVehicle" then
+		local exitVehicle = remotes:FindFirstChild("ExitVehicle")
+		if not exitVehicle or not exitVehicle:IsA("RemoteEvent") then
+			error("ExitVehicle remote missing")
+		end
+		exitVehicle:FireServer()
+		return {}
+	end
+	error("Unknown test command: " .. tostring(action))
+end
+
+commandRemote.OnClientEvent:Connect(function(payload)
+	if typeof(payload) ~= "table" or payload.Nonce ~= nonce or typeof(payload.Id) ~= "number" then
+		return
+	end
+	task.spawn(function()
+		local ok, result = xpcall(function()
+			return executeCommand(payload)
+		end, debug.traceback)
+		reportRemote:FireServer({
+			Kind = "CommandComplete",
+			Nonce = nonce,
+			CommandId = payload.Id,
+			Success = ok,
+			Error = if ok then "" else tostring(result),
+			Data = if ok then result else {},
+		})
+	end)
+end)
+
+local factionId = waitUntil(20, function()
+	local value = player:GetAttribute("FactionId")
+	return if typeof(value) == "number" then value else nil
+end)
+local character = waitUntil(20, function()
+	local current = player.Character
+	return if current and current:FindFirstChildOfClass("Humanoid") and current:FindFirstChild("HumanoidRootPart") then current else nil
+end)
+local hud = waitUntil(20, function()
+	local playerGui = player:FindFirstChildOfClass("PlayerGui")
+	local candidate = playerGui and playerGui:FindFirstChild("TriFrontHUD")
+	return if candidate and candidate:GetAttribute("Ready") == true then candidate else nil
+end)
+
+local teamText = ""
+local baseCardCount = 0
+if hud then
+	local topBar = hud:FindFirstChild("TopBar")
+	local teamLabel = topBar and topBar:FindFirstChild("Team")
+	local baseStrip = topBar and topBar:FindFirstChild("BaseStrip")
+	local expectedTeam = factionId and Config.TeamById[factionId]
+	if teamLabel and teamLabel:IsA("TextLabel") and expectedTeam then
+		waitUntil(10, function()
+			return teamLabel.Text == expectedTeam.Name
+		end)
+		teamText = teamLabel.Text
+	end
+	if baseStrip then
+		for _, baseData in Config.Bases do
+			local card = baseStrip:FindFirstChild(baseData.Id)
+			if card and card:IsA("Frame") then
+				baseCardCount += 1
+			end
+		end
+	end
+end
+
+reportRemote:FireServer({
+	Kind = "Ready",
+	Nonce = nonce,
+	FactionId = factionId or 0,
+	CharacterReady = character ~= nil,
+	HudReady = hud ~= nil,
+	TeamText = teamText,
+	BaseCardCount = baseCardCount,
+})
+print(string.format("[TRI-FRONT][MULTI][CLIENT_READY] user=%d faction=%s hud=%s", player.UserId, tostring(factionId), tostring(hud ~= nil)))
+]]></ProtectedString>
+						<bool name="Disabled">false</bool>
+						<Content name="LinkedSource"><null></null></Content>
+						<token name="RunContext">0</token>
+						<string name="ScriptGuid">{108F7B42-230C-4E3A-8182-BE5A64BCAE2D}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">MultiplayerProbe</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003da</UniqueId>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+		<Item class="StarterCharacterScripts" referent="RBX71A503B775DD47289736727ABBB17114">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">StarterCharacterScripts</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003de</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="StarterPack" referent="RBXD6A9956763E1408685EDABD9EF684FE0">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterPack</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000036f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="StarterGui" referent="RBX871DC9F76BE34FE8A612F0442182E4E9">
+		<Properties>
+			<token name="ClipsDescendantsSupportsRotation">0</token>
+			<bool name="ResetPlayerGuiOnSpawn">true</bool>
+			<token name="RtlTextSupport">0</token>
+			<token name="ScreenOrientation">2</token>
+			<bool name="ShowDevelopmentGui">true</bool>
+			<Ref name="StudioDefaultStyleSheet">null</Ref>
+			<Ref name="StudioInsertWidgetLayerCollectorAutoLinkStyleSheet">null</Ref>
+			<token name="VirtualCursorMode">0</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">StarterGui</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000370</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LocalizationService" referent="RBXDF107F237CC04FEB97980A28949455D3">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LocalizationService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000372</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TeleportService" referent="RBX78CFA6B1FFEC45EDBE520A4E97DE20F5">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Teleport Service</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000376</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="PhysicsService" referent="RBXDB7AD06B506F431D912617B85FDDDEAD">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">PhysicsService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000378</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="InsertService" referent="RBX83F0B9001EDC4C5AA6001131C29643B5">
+		<Properties>
+			<bool name="AllowInsertFreeModels">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">InsertService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000037b</UniqueId>
+		</Properties>
+		<Item class="StringValue" referent="RBX7C08176BCADD4684AC4171888D4F56CE">
+			<Properties>
+				<string name="Value">{15BB2305-727F-4526-9841-F57BF1D1B4ED}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">InsertionHash</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000b3c</UniqueId>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="GamePassService" referent="RBX5DF3978234354E00BCE3E5A867B9A22A">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">GamePassService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000037c</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Debris" referent="RBX943CF699EBF24C5CBBC6CA90528144E1">
+		<Properties>
+			<int name="MaxItems">1000</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Debris</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000037d</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="CookiesService" referent="RBX636527129F5F4B919FE051C706404419">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">CookiesService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000037e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Selection" referent="RBXC55B6F7D53E74B3FAB01E7625028E4D5">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Selection</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000037f</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VRService" referent="RBX0AA5AE4715C441FFA2530999B0D14C4A">
+		<Properties>
+			<token name="AutomaticScaling">0</token>
+			<bool name="AvatarGestures">false</bool>
+			<token name="ControllerModels">1</token>
+			<bool name="FadeOutViewOnCollision">true</bool>
+			<token name="LaserPointer">1</token>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VRService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000383</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ContextActionService" referent="RBX08693DFF82E748BB878F019D1A1AB8DC">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ContextActionService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000384</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ScriptService" referent="RBXE082680343B24498803C14FD9143B15B">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ScriptService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000385</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AssetService" referent="RBX1B9264C6FBC24391B7973F83ABB7CF44">
+		<Properties>
+			<bool name="AllowInsertFreeAssets">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AssetService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000386</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TouchInputService" referent="RBX443F8D6958F74B8B946B8A144E9E2D40">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TouchInputService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000388</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AvatarSettings" referent="RBXF6D4B1A75C9B4B5586B244671D74BD18">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">AvatarSettings</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d33430000038e</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Packages" referent="RBXA209DF9134AB420D80689C5C0C48593A">
+		<Properties>
+			<bool name="IsDehydrated">false</bool>
+			<int name="ShellPackagesCount">0</int>
+			<int name="SkippedInstancesCount">0</int>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Packages</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000392</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="GuidRegistryService" referent="RBX428BB899E19C4D2797A369BF795665D7">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">GuidRegistryService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000393</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ServiceVisibilityService" referent="RBX711F63D255A94677B030FDA60E208783">
+		<Properties>
+			<BinaryString name="HiddenServices">AAAAAA==</BinaryString>
+			<BinaryString name="VisibleServices">AAAAAA==</BinaryString>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServiceVisibilityService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000394</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LuaWebService" referent="RBXA078639832F64162B10B55F0D18AC99B">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LuaWebService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003b2</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ProcessInstancePhysicsService" referent="RBX2161D0ECD2984D92822E5711F547BB97">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ProcessInstancePhysicsService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003b3</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedStorage" referent="0">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ReplicatedStorage</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003b4</UniqueId>
+		</Properties>
+		<Item class="Folder" referent="1">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Shared</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003bd</UniqueId>
+			</Properties>
+			<Item class="ModuleScript" referent="2">
+				<Properties>
+					<Content name="LinkedSource"><null></null></Content>
+					<ProtectedString name="Source"><![CDATA[--!strict
+
+local Config = {}
+
+Config.GameName = "TRI-FRONT"
+
+Config.Teams = {
+	{
+		Id = 1,
+		Key = "Vanguard",
+		Name = "赤焰军团",
+		BrickColor = "Bright red",
+		Color = Color3.fromRGB(220, 55, 55),
+		InitialBaseId = "ALPHA",
+	},
+	{
+		Id = 2,
+		Key = "Aegis",
+		Name = "苍穹军团",
+		BrickColor = "Bright blue",
+		Color = Color3.fromRGB(50, 125, 235),
+		InitialBaseId = "BRAVO",
+	},
+	{
+		Id = 3,
+		Key = "Nomad",
+		Name = "荒原军团",
+		BrickColor = "Lime green",
+		Color = Color3.fromRGB(80, 190, 90),
+		InitialBaseId = "CHARLIE",
+	},
+}
+
+Config.Bases = {
+	{
+		Id = "ALPHA",
+		DisplayName = "ALPHA 北境基地",
+		InitialTeamId = 1,
+		Position = Vector3.new(0, 0, -610),
+	},
+	{
+		Id = "BRAVO",
+		DisplayName = "BRAVO 西南基地",
+		InitialTeamId = 2,
+		Position = Vector3.new(-530, 0, 360),
+	},
+	{
+		Id = "CHARLIE",
+		DisplayName = "CHARLIE 东南基地",
+		InitialTeamId = 3,
+		Position = Vector3.new(530, 0, 360),
+	},
+}
+
+Config.Map = {
+	HalfSize = 850,
+	GroundY = 0,
+	GroundThickness = 12,
+	CaptureRadius = 48,
+	BaseRadius = 105,
+	WorldBoundary = 810,
+	JetMinAltitude = 18,
+	JetMaxAltitude = 430,
+}
+
+Config.Player = {
+	WalkSpeed = 18,
+	JumpPower = 50,
+	SpawnProtectionSeconds = 4,
+}
+
+Config.Capture = {
+	TickSeconds = 0.25,
+	CaptureSeconds = 16,
+	RecoverySeconds = 8,
+	EmptyDecaySeconds = 28,
+}
+
+Config.Weapon = {
+	MagazineSize = 30,
+	Damage = 28,
+	HeadshotMultiplier = 1.75,
+	FireInterval = 0.11,
+	ReloadSeconds = 2.1,
+	Range = 900,
+}
+
+Config.Vehicles = {
+	RespawnSeconds = 12,
+	Tank = {
+		MaxHealth = 650,
+		Speed = 62,
+		TurnRate = math.rad(58),
+		FireInterval = 2.2,
+		Range = 850,
+		BlastRadius = 30,
+		Damage = 120,
+		VehicleDamage = 180,
+	},
+	Jet = {
+		MaxHealth = 420,
+		MinSpeed = 85,
+		MaxSpeed = 210,
+		TurnResponsiveness = 1.8,
+		FireInterval = 0.16,
+		Range = 1300,
+		Damage = 24,
+		VehicleDamage = 35,
+	},
+}
+
+Config.Round = {
+	VictoryDisplaySeconds = 10,
+	ResetDelaySeconds = 3,
+}
+
+Config.RemoteNames = {
+	"FireWeapon",
+	"ReloadWeapon",
+	"VehicleAim",
+	"VehicleFire",
+	"ExitVehicle",
+	"ShotFX",
+	"HitConfirm",
+	"Announcement",
+}
+
+local teamById = {}
+for _, teamData in Config.Teams do
+	teamById[teamData.Id] = teamData
+end
+Config.TeamById = teamById
+
+local baseById = {}
+for _, baseData in Config.Bases do
+	baseById[baseData.Id] = baseData
+end
+Config.BaseById = baseById
+
+return Config
+]]></ProtectedString>
+					<string name="ScriptGuid">{A55FC369-14D4-4B52-87B4-66B510D62387}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">GameConfig</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003be</UniqueId>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="ServerScriptService" referent="3">
+		<Properties>
+			<bool name="LoadStringEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerScriptService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003b5</UniqueId>
+		</Properties>
+		<Item class="Folder" referent="4">
+			<Properties>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Server</string>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003c2</UniqueId>
+			</Properties>
+			<Item class="Script" referent="5">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[--!strict
+
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Players = game:GetService("Players")
+
+local Config = require(ReplicatedStorage.Shared.GameConfig)
+local servicesFolder = script.Parent.Services
+local TeamService = require(servicesFolder.TeamService)
+local MapService = require(servicesFolder.MapService)
+local CaptureService = require(servicesFolder.CaptureService)
+local CombatService = require(servicesFolder.CombatService)
+local VehicleService = require(servicesFolder.VehicleService)
+local RoundService = require(servicesFolder.RoundService)
+
+Players.RespawnTime = 4
+
+local remotesFolder = ReplicatedStorage:FindFirstChild("Remotes")
+if not remotesFolder then
+	remotesFolder = Instance.new("Folder")
+	remotesFolder.Name = "Remotes"
+	remotesFolder.Parent = ReplicatedStorage
+end
+
+local remotes = {}
+for _, remoteName in Config.RemoteNames do
+	local remote = remotesFolder:FindFirstChild(remoteName)
+	if not remote or not remote:IsA("RemoteEvent") then
+		if remote then
+			remote:Destroy()
+		end
+		remote = Instance.new("RemoteEvent")
+		remote.Name = remoteName
+		remote.Parent = remotesFolder
+	end
+	remotes[remoteName] = remote
+end
+
+local gameState = ReplicatedStorage:FindFirstChild("GameState")
+if not gameState then
+	gameState = Instance.new("Folder")
+	gameState.Name = "GameState"
+	gameState.Parent = ReplicatedStorage
+end
+
+local teamService = TeamService.new(Config)
+teamService:CreateTeams()
+
+local mapService = MapService.new(Config, gameState)
+mapService:Build()
+teamService:SetSpawnProvider(function(teamId)
+	return mapService:GetSpawnForTeam(teamId)
+end)
+
+local vehicleService = VehicleService.new(Config, mapService, teamService, remotes)
+local combatService = CombatService.new(Config, teamService, remotes)
+combatService:SetVehicleService(vehicleService)
+local captureService = CaptureService.new(Config, mapService, teamService)
+local roundService = RoundService.new(
+	Config,
+	gameState,
+	mapService,
+	teamService,
+	captureService,
+	combatService,
+	vehicleService,
+	remotes
+)
+
+teamService:Start()
+combatService:Start()
+vehicleService:Start()
+roundService:Start()
+captureService:Start()
+
+print(string.format("[%s] Server vertical slice started", Config.GameName))
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{309B9BF6-E150-4B16-9E75-B081669A11C8}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Main</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003c3</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="6">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[--!strict
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local StudioTestService = game:GetService("StudioTestService")
+local Workspace = game:GetService("Workspace")
+
+if not RunService:IsStudio() then
+	return
+end
+
+local argsOk, testArgs = pcall(function()
+	return StudioTestService:GetTestArgs()
+end)
+if not argsOk
+	or typeof(testArgs) ~= "table"
+	or testArgs.Protocol ~= "TriFrontMultiplayerSmoke"
+	or typeof(testArgs.Nonce) ~= "string"
+	or testArgs.Nonce == ""
+then
+	return
+end
+local nonce = testArgs.Nonce
+
+local Config = require(ReplicatedStorage.Shared.GameConfig)
+
+local oldFolder = ReplicatedStorage:FindFirstChild("MultiplayerTest")
+if oldFolder then
+	oldFolder:Destroy()
+end
+
+local testFolder = Instance.new("Folder")
+testFolder.Name = "MultiplayerTest"
+testFolder:SetAttribute("Status", "RUNNING")
+testFolder:SetAttribute("Stage", "BOOT")
+testFolder:SetAttribute("Failures", "")
+testFolder:SetAttribute("Protocol", "TriFrontMultiplayerSmoke")
+testFolder:SetAttribute("Nonce", nonce)
+testFolder.Parent = ReplicatedStorage
+
+local commandRemote = Instance.new("RemoteEvent")
+commandRemote.Name = "Command"
+commandRemote.Parent = testFolder
+
+local reportRemote = Instance.new("RemoteEvent")
+reportRemote.Name = "Report"
+reportRemote.Parent = testFolder
+
+local readyReports = {}
+local commandReports = {}
+local commandOwners = {}
+local nextCommandId = 0
+local finished = false
+
+reportRemote.OnServerEvent:Connect(function(player, payload)
+	if typeof(payload) ~= "table" or payload.Nonce ~= nonce then
+		return
+	end
+	if payload.Kind == "Ready" then
+		readyReports[player.UserId] = payload
+	elseif payload.Kind == "CommandComplete"
+		and typeof(payload.CommandId) == "number"
+		and commandOwners[payload.CommandId] == player
+	then
+		commandReports[payload.CommandId] = {
+			Player = player,
+			Success = payload.Success == true,
+			Error = tostring(payload.Error or ""),
+			Data = if typeof(payload.Data) == "table" then payload.Data else {},
+		}
+	end
+end)
+
+local function waitUntil(description, timeoutSeconds, predicate)
+	local deadline = os.clock() + timeoutSeconds
+	local lastError = nil
+	while os.clock() < deadline do
+		local ok, result = pcall(predicate)
+		if ok and result then
+			return result
+		elseif not ok then
+			lastError = result
+		end
+		task.wait(0.05)
+	end
+	error("Timed out waiting for " .. description .. if lastError then ": " .. tostring(lastError) else "")
+end
+
+local function sendCommand(player, action, data)
+	nextCommandId += 1
+	local commandId = nextCommandId
+	commandOwners[commandId] = player
+	commandRemote:FireClient(player, {
+		Id = commandId,
+		Nonce = nonce,
+		Action = action,
+		Data = data or {},
+	})
+	return commandId
+end
+
+local function waitForCommand(commandId, timeoutSeconds)
+	local report = waitUntil("client command " .. tostring(commandId), timeoutSeconds, function()
+		return commandReports[commandId]
+	end)
+	commandOwners[commandId] = nil
+	if not report.Success then
+		error("Client command " .. tostring(commandId) .. " failed: " .. report.Error)
+	end
+	return report
+end
+
+local function getCharacter(player)
+	return waitUntil("character for " .. player.Name, 20, function()
+		local character = player.Character
+		local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+		local root = character and character:FindFirstChild("HumanoidRootPart")
+		return if character and humanoid and root and root:IsA("BasePart") and humanoid.Health > 0 then character else nil
+	end)
+end
+
+local function positionPlayer(player, position, lookTarget, anchored)
+	local character = getCharacter(player)
+	local humanoid = character:FindFirstChildOfClass("Humanoid")
+	local root = character:FindFirstChild("HumanoidRootPart")
+	if not humanoid or not root or not root:IsA("BasePart") then
+		error("Character components missing for " .. player.Name)
+	end
+	humanoid.Sit = false
+	for _, child in character:GetChildren() do
+		if child:IsA("ForceField") then
+			child:Destroy()
+		end
+	end
+	root.Anchored = anchored
+	character:PivotTo(CFrame.lookAt(position, lookTarget))
+	return character, humanoid, root
+end
+
+local function findVehicle(runtime, vehicleType, teamId)
+	for _, descendant in runtime:GetDescendants() do
+		if descendant:IsA("Model")
+			and descendant:GetAttribute("VehicleType") == vehicleType
+			and descendant:GetAttribute("TeamId") == teamId
+		then
+			return descendant
+		end
+	end
+	return nil
+end
+
+local function finish(status, summary, failures)
+	if finished then
+		return
+	end
+	finished = true
+	testFolder:SetAttribute("Status", status)
+	testFolder:SetAttribute("Summary", summary)
+	testFolder:SetAttribute("Failures", failures)
+	if status == "PASS" then
+		print("[TRI-FRONT][MULTI][PASS] " .. summary)
+	else
+		warn("[TRI-FRONT][MULTI][FAIL] " .. failures)
+	end
+	StudioTestService:EndTest({
+		Status = status,
+		Summary = summary,
+		Failures = failures,
+		Nonce = nonce,
+	})
+end
+
+local function runTest()
+	testFolder:SetAttribute("Stage", "CLIENT_BOOT")
+	local runtime = waitUntil("TriFront runtime", 20, function()
+		return Workspace:FindFirstChild("TriFrontRuntime")
+	end)
+	local gameState = waitUntil("GameState", 20, function()
+		return ReplicatedStorage:FindFirstChild("GameState")
+	end)
+	local basesState = waitUntil("base state", 20, function()
+		return gameState:FindFirstChild("Bases")
+	end)
+	waitUntil("three players", 30, function()
+		return #Players:GetPlayers() == 3
+	end)
+	waitUntil("three ready clients", 30, function()
+		local count = 0
+		for _ in readyReports do
+			count += 1
+		end
+		return count == 3
+	end)
+
+	local playersByTeam = {}
+	for _, player in Players:GetPlayers() do
+		local teamId = player:GetAttribute("FactionId")
+		if typeof(teamId) ~= "number" or not Config.TeamById[teamId] then
+			error("Player has invalid faction: " .. player.Name)
+		end
+		if playersByTeam[teamId] then
+			error("Two players assigned to faction " .. tostring(teamId))
+		end
+		playersByTeam[teamId] = player
+		local report = readyReports[player.UserId]
+		if not report or not report.CharacterReady or not report.HudReady then
+			error("Client did not finish character/HUD boot: " .. player.Name)
+		end
+		if report.BaseCardCount ~= #Config.Bases then
+			error("HUD base card count mismatch for " .. player.Name)
+		end
+		if report.TeamText ~= Config.TeamById[teamId].Name then
+			error("HUD team text mismatch for " .. player.Name)
+		end
+	end
+	for _, teamData in Config.Teams do
+		if not playersByTeam[teamData.Id] then
+			error("No client assigned to faction " .. teamData.Key)
+		end
+	end
+
+	local platform = Instance.new("Part")
+	platform.Name = "MultiplayerTestPlatform"
+	platform.Size = Vector3.new(220, 2, 160)
+	platform.CFrame = CFrame.new(0, 300, 0)
+	platform.Anchored = true
+	platform.Material = Enum.Material.Concrete
+	platform.Parent = Workspace
+
+	local stagingPositions = {
+		[1] = Vector3.new(-70, 305, 45),
+		[2] = Vector3.new(0, 305, 45),
+		[3] = Vector3.new(70, 305, 45),
+	}
+	local function stagePlayer(teamId)
+		local position = stagingPositions[teamId]
+		positionPlayer(playersByTeam[teamId], position, position + Vector3.new(0, 0, -10), true)
+	end
+	local function stageAll()
+		for _, teamData in Config.Teams do
+			stagePlayer(teamData.Id)
+		end
+	end
+	stageAll()
+
+	testFolder:SetAttribute("Stage", "COMBAT")
+	local shooter = playersByTeam[1]
+	local target = playersByTeam[2]
+	positionPlayer(shooter, Vector3.new(0, 305, 35), Vector3.new(0, 305, 0), true)
+	local targetCharacter, targetHumanoid = positionPlayer(target, Vector3.new(0, 305, 0), Vector3.new(0, 305, 35), true)
+	stagePlayer(3)
+	local shooterCharacter = getCharacter(shooter)
+	local shooterHead = shooterCharacter:FindFirstChild("Head")
+	local targetHead = targetCharacter:FindFirstChild("Head")
+	if not shooterHead or not targetHead or not shooterHead:IsA("BasePart") or not targetHead:IsA("BasePart") then
+		error("Combat test heads missing")
+	end
+	local healthBefore = targetHumanoid.Health
+	local ammoBefore = shooter:GetAttribute("Ammo")
+	local fireCommand = sendCommand(shooter, "FireRifle", {
+		Direction = (targetHead.Position - shooterHead.Position).Unit,
+	})
+	waitForCommand(fireCommand, 5)
+	waitUntil("enemy rifle damage", 5, function()
+		return targetHumanoid.Health < healthBefore
+	end)
+	if typeof(ammoBefore) ~= "number" or (shooter:GetAttribute("Ammo") or ammoBefore) >= ammoBefore then
+		error("Rifle ammo did not decrease")
+	end
+	targetHumanoid.Health = targetHumanoid.MaxHealth
+	print("[TRI-FRONT][MULTI][STAGE_PASS] combat")
+
+	local function prepareVehicleWeaponTarget(targetPlayer, origin, direction, distance, proxySize)
+		local targetPosition = origin + direction.Unit * distance
+		local character, humanoid, root = positionPlayer(targetPlayer, targetPosition, origin, true)
+		local originalMaxHealth = humanoid.MaxHealth
+		local originalHealth = humanoid.Health
+		humanoid.MaxHealth = 500
+		humanoid.Health = 500
+
+		local oldProxy = character:FindFirstChild("VehicleWeaponTarget")
+		if oldProxy then
+			oldProxy:Destroy()
+		end
+		local proxy = Instance.new("Part")
+		proxy.Name = "VehicleWeaponTarget"
+		proxy.Size = proxySize
+		proxy.CFrame = CFrame.lookAt(root.Position, root.Position - direction.Unit)
+		proxy.Anchored = true
+		proxy.CanCollide = false
+		proxy.CanTouch = false
+		proxy.CanQuery = true
+		proxy.Transparency = 1
+		proxy.Parent = character
+
+		return humanoid, proxy, originalMaxHealth, originalHealth
+	end
+
+	local function testVehicle(teamId, vehicleType, minimumDistance, targetTeamId)
+		testFolder:SetAttribute("Stage", string.upper(vehicleType))
+		local player = playersByTeam[teamId]
+		local vehicle = findVehicle(runtime, vehicleType, teamId)
+		if not vehicle then
+			error(vehicleType .. " missing for team " .. tostring(teamId))
+		end
+		local seat = vehicle:FindFirstChild("DriverSeat")
+		if not seat or not seat:IsA("VehicleSeat") then
+			error(vehicleType .. " DriverSeat missing")
+		end
+		player:SetAttribute("StudioAutomationInput", true)
+		task.wait(0.25)
+		local character, humanoid, root = positionPlayer(player, seat.Position + Vector3.new(0, 4, 0), seat.Position + seat.CFrame.LookVector * 10, false)
+		root.Anchored = false
+		seat:Sit(humanoid)
+		waitUntil(vehicleType .. " seat occupancy", 5, function()
+			return seat.Occupant == humanoid and humanoid.SeatPart == seat
+		end)
+		local startPosition = vehicle:GetPivot().Position
+		local driveCommand = sendCommand(player, "DriveVehicle", {
+			Direction = vehicle:GetPivot().LookVector,
+			Throttle = 1,
+			Steer = 0,
+			Duration = 1.1,
+		})
+		local driveReport = waitForCommand(driveCommand, 6)
+		waitUntil(vehicleType .. " movement", 6, function()
+			return (vehicle:GetPivot().Position - startPosition).Magnitude >= minimumDistance
+		end)
+		if not driveReport.Data.VehicleHudReady then
+			error(vehicleType .. " HUD did not switch into vehicle mode: " .. tostring(driveReport.Data.VehicleHudText))
+		end
+
+		testFolder:SetAttribute("Stage", string.upper(vehicleType) .. "_WEAPON")
+		local muzzle = vehicle:FindFirstChild("Muzzle", true)
+		if not muzzle or not muzzle:IsA("BasePart") then
+			error(vehicleType .. " muzzle missing")
+		end
+		local fireDirection = vehicle:GetPivot().LookVector
+		local targetDistance = if vehicleType == "Tank" then 18 else 40
+		local proxySize = if vehicleType == "Tank" then Vector3.new(12, 12, 4) else Vector3.new(72, 72, 20)
+		local targetPlayer = playersByTeam[targetTeamId]
+		local targetHumanoid, targetProxy, originalMaxHealth, originalHealth = prepareVehicleWeaponTarget(
+			targetPlayer,
+			muzzle.Position,
+			fireDirection,
+			targetDistance,
+			proxySize
+		)
+		local targetHealthBefore = targetHumanoid.Health
+		local fireCommand = sendCommand(player, "FireVehicle", {
+			Direction = fireDirection,
+			WeaponType = vehicleType,
+			Shots = 2,
+			Spacing = 0,
+			CooldownRetrySeconds = (if vehicleType == "Tank" then Config.Vehicles.Tank.FireInterval else Config.Vehicles.Jet.FireInterval) + 0.15,
+			ObserveSeconds = 0.45,
+		})
+		local fireReport = waitForCommand(fireCommand, 8)
+		waitUntil(vehicleType .. " weapon damage", 4, function()
+			return targetHumanoid.Health < targetHealthBefore
+		end)
+		local damageDealt = targetHealthBefore - targetHumanoid.Health
+		local maximumSingleShotDamage = if vehicleType == "Tank" then Config.Vehicles.Tank.Damage else Config.Vehicles.Jet.Damage
+		if damageDealt <= maximumSingleShotDamage or damageDealt > maximumSingleShotDamage * 2 + 0.75 then
+			error(vehicleType .. " cooldown/retry damage was outside two accepted shots: " .. tostring(damageDealt))
+		end
+		if fireReport.Data.ShotFXCount ~= 2 then
+			error(vehicleType .. " expected two accepted ShotFX, got " .. tostring(fireReport.Data.ShotFXCount))
+		end
+		if fireReport.Data.HitConfirmCount ~= 2 then
+			error(vehicleType .. " expected two hit confirmations, got " .. tostring(fireReport.Data.HitConfirmCount))
+		end
+		print("[TRI-FRONT][MULTI][STAGE_PASS] " .. string.lower(vehicleType) .. "_fire")
+		targetProxy:Destroy()
+		targetHumanoid.MaxHealth = originalMaxHealth
+		targetHumanoid.Health = math.min(originalHealth, originalMaxHealth)
+		stagePlayer(targetTeamId)
+
+		local exitCommand = sendCommand(player, "ExitVehicle", {})
+		waitForCommand(exitCommand, 4)
+		waitUntil(vehicleType .. " exit", 4, function()
+			return seat.Occupant == nil
+		end)
+		player:SetAttribute("StudioAutomationInput", false)
+		stagePlayer(teamId)
+		print("[TRI-FRONT][MULTI][STAGE_PASS] " .. string.lower(vehicleType))
+	end
+
+	testVehicle(1, "Tank", 4, 2)
+	testVehicle(2, "Jet", 12, 3)
+	stageAll()
+
+	local function moveToBase(teamId, baseId, offsetX)
+		local baseData = Config.BaseById[baseId]
+		local position = baseData.Position + Vector3.new(offsetX or 0, 4, 0)
+		positionPlayer(playersByTeam[teamId], position, position + Vector3.new(0, 0, -10), true)
+	end
+	local function baseState(baseId)
+		return basesState:FindFirstChild(baseId)
+	end
+
+	testFolder:SetAttribute("Stage", "CAPTURE")
+	stageAll()
+	moveToBase(2, "ALPHA", 0)
+	waitUntil("ALPHA captured by team 2", 6, function()
+		return baseState("ALPHA"):GetAttribute("OwnerTeamId") == 2
+	end)
+	print("[TRI-FRONT][MULTI][STAGE_PASS] capture")
+
+	testFolder:SetAttribute("Stage", "CONTESTED")
+	stageAll()
+	moveToBase(1, "BRAVO", -4)
+	moveToBase(3, "BRAVO", 4)
+	waitUntil("BRAVO contested", 4, function()
+		return baseState("BRAVO"):GetAttribute("Contested") == true
+	end)
+	local contestedProgress = baseState("BRAVO"):GetAttribute("CaptureProgress") or 0
+	task.wait(0.35)
+	local afterContested = baseState("BRAVO"):GetAttribute("CaptureProgress") or 0
+	if math.abs(afterContested - contestedProgress) > 1 then
+		error("Capture progress changed while contested")
+	end
+	stagePlayer(3)
+	waitUntil("BRAVO captured by team 1", 6, function()
+		return baseState("BRAVO"):GetAttribute("OwnerTeamId") == 1
+	end)
+	print("[TRI-FRONT][MULTI][STAGE_PASS] contested")
+
+	testFolder:SetAttribute("Stage", "VICTORY")
+	stageAll()
+	moveToBase(1, "ALPHA", 0)
+	waitUntil("ALPHA captured by team 1", 6, function()
+		return baseState("ALPHA"):GetAttribute("OwnerTeamId") == 1
+	end)
+	stageAll()
+	moveToBase(1, "CHARLIE", 0)
+	waitUntil("team 1 victory", 6, function()
+		return gameState:GetAttribute("RoundPhase") == "Victory" and gameState:GetAttribute("WinnerTeamId") == 1
+	end)
+	print("[TRI-FRONT][MULTI][STAGE_PASS] victory")
+
+	testFolder:SetAttribute("Stage", "RESET")
+	waitUntil("round reset", 8, function()
+		return gameState:GetAttribute("RoundPhase") == "Active"
+			and (gameState:GetAttribute("RoundNumber") or 0) >= 2
+	end)
+	for _, baseData in Config.Bases do
+		if baseState(baseData.Id):GetAttribute("OwnerTeamId") ~= baseData.InitialTeamId then
+			error(baseData.Id .. " owner did not reset")
+		end
+	end
+	print("[TRI-FRONT][MULTI][STAGE_PASS] reset")
+
+	local summary = "clients=3 hud=3 combat=pass tank=pass tank_fire=pass jet=pass jet_fire=pass capture=pass contested=pass victory=pass reset=pass"
+	finish("PASS", summary, "")
+end
+
+task.delay(120, function()
+	if not finished then
+		finish("FAIL", "multiplayer smoke timed out", "PlayServer test exceeded 120 seconds")
+	end
+end)
+
+local ok, failure = xpcall(runTest, debug.traceback)
+if not ok then
+	finish("FAIL", "multiplayer smoke failed", tostring(failure))
+end
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{015496EE-97CF-42D7-981E-C29086F96010}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">MultiplayerSmoke</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003c4</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Script" referent="7">
+				<Properties>
+					<ProtectedString name="Source"><![CDATA[--!strict
+
+local RunService = game:GetService("RunService")
+if not RunService:IsStudio() then
+	return
+end
+
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local StudioTestService = game:GetService("StudioTestService")
+local Teams = game:GetService("Teams")
+local Workspace = game:GetService("Workspace")
+
+local Config = require(ReplicatedStorage.Shared.GameConfig)
+
+local resultFolder = ReplicatedStorage:FindFirstChild("RuntimeSelfTest")
+if resultFolder then
+	resultFolder:Destroy()
+end
+
+resultFolder = Instance.new("Folder")
+resultFolder.Name = "RuntimeSelfTest"
+resultFolder:SetAttribute("Status", "RUNNING")
+resultFolder:SetAttribute("Failures", "")
+resultFolder.Parent = ReplicatedStorage
+
+local failures = {}
+
+local function fail(message)
+	table.insert(failures, message)
+end
+
+local function expect(condition, message)
+	if not condition then
+		fail(message)
+	end
+end
+
+local function findVehicleModels(runtime)
+	local vehicles = {}
+	if not runtime then
+		return vehicles
+	end
+	for _, descendant in runtime:GetDescendants() do
+		if descendant:IsA("Model") and typeof(descendant:GetAttribute("VehicleId")) == "string" then
+			table.insert(vehicles, descendant)
+		end
+	end
+	return vehicles
+end
+
+local function waitForBootstrap()
+	local deadline = os.clock() + 15
+	while os.clock() < deadline do
+		local runtime = Workspace:FindFirstChild("TriFrontRuntime")
+		local gameState = ReplicatedStorage:FindFirstChild("GameState")
+		local remotes = ReplicatedStorage:FindFirstChild("Remotes")
+		local bases = gameState and gameState:FindFirstChild("Bases")
+		if runtime and gameState and remotes and bases and #findVehicleModels(runtime) >= 6 and gameState:GetAttribute("RoundPhase") == "Active" then
+			return runtime, gameState, remotes, bases
+		end
+		task.wait(0.2)
+	end
+	return nil, nil, nil, nil
+end
+
+local function runChecks()
+	local runtime, gameState, remotes, basesState = waitForBootstrap()
+	resultFolder:SetAttribute("ServerStarted", runtime ~= nil and gameState ~= nil and remotes ~= nil)
+	expect(runtime ~= nil, "Workspace.TriFrontRuntime missing after 15s")
+	expect(gameState ~= nil, "ReplicatedStorage.GameState missing after 15s")
+	expect(remotes ~= nil, "ReplicatedStorage.Remotes missing after 15s")
+	if not runtime or not gameState or not remotes or not basesState then
+		return
+	end
+
+	local teamCount = 0
+	for _, teamData in Config.Teams do
+		local team = Teams:FindFirstChild(teamData.Key)
+		if team and team:IsA("Team") then
+			teamCount += 1
+			expect(team:GetAttribute("FactionId") == teamData.Id, teamData.Key .. " FactionId mismatch")
+			expect(team.TeamColor == BrickColor.new(teamData.BrickColor), teamData.Key .. " TeamColor mismatch")
+		else
+			fail("Team missing: " .. teamData.Key)
+		end
+	end
+	resultFolder:SetAttribute("TeamCount", teamCount)
+	resultFolder:SetAttribute("TeamsReady", teamCount == #Config.Teams)
+
+	local baseCount = 0
+	for _, baseData in Config.Bases do
+		local state = basesState:FindFirstChild(baseData.Id)
+		local model = runtime:FindFirstChild(baseData.Id)
+		if state and state:IsA("Folder") then
+			baseCount += 1
+			expect(state:GetAttribute("OwnerTeamId") == baseData.InitialTeamId, baseData.Id .. " initial owner mismatch")
+			expect(state:GetAttribute("CaptureTeamId") == 0, baseData.Id .. " capture team should start at 0")
+			expect(state:GetAttribute("CaptureProgress") == 0, baseData.Id .. " capture progress should start at 0")
+			expect(state:GetAttribute("Contested") == false, baseData.Id .. " should not start contested")
+		else
+			fail("Base state missing: " .. baseData.Id)
+		end
+		expect(model ~= nil and model:IsA("Model") and model:GetAttribute("BaseId") == baseData.Id, "Runtime base missing: " .. baseData.Id)
+	end
+	resultFolder:SetAttribute("BaseCount", baseCount)
+	resultFolder:SetAttribute("BasesReady", baseCount == #Config.Bases)
+
+	local vehicles = findVehicleModels(runtime)
+	local vehicleIds = {}
+	local tankCount = 0
+	local jetCount = 0
+	local perBase = {}
+	local perTeam = {}
+	for _, vehicle in vehicles do
+		local vehicleId = vehicle:GetAttribute("VehicleId")
+		local vehicleType = vehicle:GetAttribute("VehicleType")
+		local baseId = vehicle:GetAttribute("BaseId")
+		local teamId = vehicle:GetAttribute("TeamId")
+		local health = vehicle:GetAttribute("Health")
+		local maxHealth = vehicle:GetAttribute("MaxHealth")
+		expect(vehicleIds[vehicleId] == nil, "Duplicate VehicleId: " .. tostring(vehicleId))
+		vehicleIds[vehicleId] = true
+		expect(Config.TeamById[teamId] ~= nil, "Vehicle has invalid TeamId: " .. tostring(teamId))
+		expect(vehicle.PrimaryPart ~= nil, tostring(vehicleId) .. " missing PrimaryPart")
+		local seat = vehicle:FindFirstChild("DriverSeat")
+		expect(seat ~= nil and seat:IsA("VehicleSeat"), tostring(vehicleId) .. " missing DriverSeat")
+		if seat and seat:IsA("VehicleSeat") then
+			expect(seat:GetAttribute("VehicleId") == vehicleId, tostring(vehicleId) .. " seat VehicleId mismatch")
+			expect(seat:GetAttribute("VehicleType") == vehicleType, tostring(vehicleId) .. " seat VehicleType mismatch")
+			expect(seat:GetAttribute("TeamId") == teamId, tostring(vehicleId) .. " seat TeamId mismatch")
+		end
+		expect(typeof(health) == "number" and typeof(maxHealth) == "number" and health == maxHealth and health > 0, tostring(vehicleId) .. " invalid initial health")
+
+		perBase[baseId] = perBase[baseId] or { Tank = 0, Jet = 0 }
+		perTeam[teamId] = (perTeam[teamId] or 0) + 1
+		if vehicleType == "Tank" then
+			tankCount += 1
+			perBase[baseId].Tank += 1
+		elseif vehicleType == "Jet" then
+			jetCount += 1
+			perBase[baseId].Jet += 1
+		else
+			fail("Unknown vehicle type: " .. tostring(vehicleType))
+		end
+	end
+
+	for _, baseData in Config.Bases do
+		local counts = perBase[baseData.Id]
+		expect(counts ~= nil and counts.Tank == 1 and counts.Jet == 1, baseData.Id .. " must start with one Tank and one Jet")
+	end
+	for _, teamData in Config.Teams do
+		expect(perTeam[teamData.Id] == 2, teamData.Key .. " must start with two vehicles")
+	end
+	resultFolder:SetAttribute("VehicleCount", #vehicles)
+	resultFolder:SetAttribute("TankCount", tankCount)
+	resultFolder:SetAttribute("JetCount", jetCount)
+	resultFolder:SetAttribute("VehiclesReady", #vehicles == 6 and tankCount == 3 and jetCount == 3)
+
+	local remoteCount = 0
+	for _, remoteName in Config.RemoteNames do
+		local remote = remotes:FindFirstChild(remoteName)
+		if remote and remote:IsA("RemoteEvent") then
+			remoteCount += 1
+		else
+			fail("RemoteEvent missing: " .. remoteName)
+		end
+	end
+	resultFolder:SetAttribute("RemoteCount", remoteCount)
+	resultFolder:SetAttribute("RemotesReady", remoteCount == #Config.RemoteNames)
+
+	local roundReady = gameState:GetAttribute("RoundNumber") == 1
+		and gameState:GetAttribute("WinnerTeamId") == 0
+		and gameState:GetAttribute("RoundPhase") == "Active"
+	resultFolder:SetAttribute("RoundReady", roundReady)
+	expect(roundReady, "Round should start Active with RoundNumber=1 and WinnerTeamId=0")
+end
+
+local ok, unexpected = xpcall(runChecks, debug.traceback)
+if not ok then
+	fail("Unexpected smoke-test error: " .. tostring(unexpected))
+end
+
+local status = if #failures == 0 then "PASS" else "FAIL"
+local summary = string.format(
+	"teams=%d bases=%d vehicles=%d tanks=%d jets=%d remotes=%d round=%s",
+	resultFolder:GetAttribute("TeamCount") or 0,
+	resultFolder:GetAttribute("BaseCount") or 0,
+	resultFolder:GetAttribute("VehicleCount") or 0,
+	resultFolder:GetAttribute("TankCount") or 0,
+	resultFolder:GetAttribute("JetCount") or 0,
+	resultFolder:GetAttribute("RemoteCount") or 0,
+	tostring((ReplicatedStorage:FindFirstChild("GameState") and ReplicatedStorage.GameState:GetAttribute("RoundPhase")) or "missing")
+)
+resultFolder:SetAttribute("Failures", table.concat(failures, " | "))
+resultFolder:SetAttribute("Status", status)
+resultFolder:SetAttribute("Summary", summary)
+
+if status == "PASS" then
+	print("[TRI-FRONT][SMOKE][PASS] " .. summary)
+else
+	warn("[TRI-FRONT][SMOKE][FAIL] " .. summary .. " failures=" .. table.concat(failures, " | "))
+end
+
+if StudioTestService:GetTestArgs() == "TriFrontRuntimeSmoke" then
+	StudioTestService:EndTest({
+		Status = status,
+		Summary = summary,
+		Failures = table.concat(failures, " | "),
+	})
+end
+]]></ProtectedString>
+					<bool name="Disabled">false</bool>
+					<Content name="LinkedSource"><null></null></Content>
+					<token name="RunContext">0</token>
+					<string name="ScriptGuid">{B3D8AEE6-73AD-40C3-9F54-F608D21AA80E}</string>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">RuntimeSmoke</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003c5</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Folder" referent="8">
+				<Properties>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">Services</string>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003c6</UniqueId>
+				</Properties>
+				<Item class="ModuleScript" referent="9">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!strict
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local StudioTestService = game:GetService("StudioTestService")
+
+local CaptureService = {}
+CaptureService.__index = CaptureService
+
+local function isMultiplayerSmokeTest()
+	if not RunService:IsStudio() then
+		return false
+	end
+	local ok, args = pcall(function()
+		return StudioTestService:GetTestArgs()
+	end)
+	return ok and (
+		args == "TriFrontMultiplayerSmoke"
+		or (typeof(args) == "table" and args.Protocol == "TriFrontMultiplayerSmoke")
+	)
+end
+
+function CaptureService.new(config, mapService, teamService)
+	local self = setmetatable({}, CaptureService)
+	self.Config = config
+	self.MapService = mapService
+	self.TeamService = teamService
+	self.Enabled = false
+	self.Running = false
+	self.States = {}
+	self.CapturedCallback = nil
+	local accelerated = isMultiplayerSmokeTest()
+	self.Timing = {
+		TickSeconds = if accelerated then 0.1 else config.Capture.TickSeconds,
+		CaptureSeconds = if accelerated then 1.0 else config.Capture.CaptureSeconds,
+		RecoverySeconds = if accelerated then 0.4 else config.Capture.RecoverySeconds,
+		EmptyDecaySeconds = if accelerated then 0.8 else config.Capture.EmptyDecaySeconds,
+	}
+	return self
+end
+
+function CaptureService:SetCapturedCallback(callback)
+	self.CapturedCallback = callback
+end
+
+function CaptureService:SetEnabled(enabled)
+	self.Enabled = enabled
+end
+
+function CaptureService:_getPresentTeams(baseRecord)
+	local present = {}
+	for _, player in Players:GetPlayers() do
+		local character = player.Character
+		local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+		local root = character and character:FindFirstChild("HumanoidRootPart")
+		if humanoid and root and root:IsA("BasePart") and humanoid.Health > 0 then
+			local seat = humanoid.SeatPart
+			local isJet = seat and seat:GetAttribute("VehicleType") == "Jet"
+			local offset = root.Position - baseRecord.Position
+			local horizontalDistance = Vector2.new(offset.X, offset.Z).Magnitude
+			if not isJet and math.abs(offset.Y) <= 24 and horizontalDistance <= self.Config.Map.CaptureRadius then
+				local teamId = self.TeamService:GetTeamId(player)
+				if teamId then
+					present[teamId] = true
+				end
+			end
+		end
+	end
+	return present
+end
+
+function CaptureService:_tickBase(baseRecord, state, deltaTime)
+	local present = self:_getPresentTeams(baseRecord)
+	local teamIds = {}
+	for teamId in present do
+		table.insert(teamIds, teamId)
+	end
+
+	state.Contested = #teamIds >= 2
+	if state.Contested then
+		self.MapService:SetCaptureState(baseRecord.Id, state.CaptureTeamId, state.Progress, true)
+		return
+	end
+
+	if #teamIds == 1 then
+		local activeTeamId = teamIds[1]
+		if activeTeamId == baseRecord.OwnerTeamId then
+			state.Progress = math.max(0, state.Progress - deltaTime / self.Timing.RecoverySeconds)
+			if state.Progress <= 0 then
+				state.CaptureTeamId = 0
+			end
+		elseif state.CaptureTeamId == 0 or state.CaptureTeamId == activeTeamId then
+			state.CaptureTeamId = activeTeamId
+			state.Progress = math.min(1, state.Progress + deltaTime / self.Timing.CaptureSeconds)
+		else
+			state.Progress = math.max(0, state.Progress - deltaTime / self.Timing.RecoverySeconds)
+			if state.Progress <= 0 then
+				state.CaptureTeamId = activeTeamId
+			end
+		end
+	else
+		state.Progress = math.max(0, state.Progress - deltaTime / self.Timing.EmptyDecaySeconds)
+		if state.Progress <= 0 then
+			state.CaptureTeamId = 0
+		end
+	end
+
+	if state.Progress >= 1 and state.CaptureTeamId ~= 0 then
+		local newOwnerId = state.CaptureTeamId
+		state.Progress = 0
+		state.CaptureTeamId = 0
+		state.Contested = false
+		self.MapService:SetBaseOwner(baseRecord.Id, newOwnerId)
+		if self.CapturedCallback then
+			self.CapturedCallback(baseRecord.Id, newOwnerId)
+		end
+	end
+
+	self.MapService:SetCaptureState(baseRecord.Id, state.CaptureTeamId, state.Progress, state.Contested)
+end
+
+function CaptureService:ResetBases()
+	for _, baseData in self.Config.Bases do
+		local state = self.States[baseData.Id]
+		if not state then
+			state = {
+				CaptureTeamId = 0,
+				Progress = 0,
+				Contested = false,
+			}
+			self.States[baseData.Id] = state
+		else
+			state.CaptureTeamId = 0
+			state.Progress = 0
+			state.Contested = false
+		end
+
+		self.MapService:SetBaseOwner(baseData.Id, baseData.InitialTeamId)
+		self.MapService:SetCaptureState(baseData.Id, 0, 0, false)
+	end
+end
+
+function CaptureService:Start()
+	if self.Running then
+		return
+	end
+
+	self.Running = true
+	self:ResetBases()
+	self.Enabled = true
+
+	task.spawn(function()
+		while self.Running do
+			task.wait(self.Timing.TickSeconds)
+			if self.Enabled then
+				for baseId, baseRecord in self.MapService:GetBases() do
+					if not self.Enabled then
+						break
+					end
+					local state = self.States[baseId]
+					if state then
+						self:_tickBase(baseRecord, state, self.Timing.TickSeconds)
+					end
+				end
+			end
+		end
+	end)
+end
+
+return CaptureService
+]]></ProtectedString>
+						<string name="ScriptGuid">{03EFF512-6C98-4750-A13C-C0366BFD8E74}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">CaptureService</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003c7</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="10">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!strict
+
+local Players = game:GetService("Players")
+local Workspace = game:GetService("Workspace")
+
+local CombatService = {}
+CombatService.__index = CombatService
+
+local function isFiniteNumber(value)
+	return typeof(value) == "number" and value == value and math.abs(value) < 1e7
+end
+
+local function isValidDirection(direction)
+	return typeof(direction) == "Vector3"
+		and isFiniteNumber(direction.X)
+		and isFiniteNumber(direction.Y)
+		and isFiniteNumber(direction.Z)
+		and direction.Magnitude > 0.8
+		and direction.Magnitude < 1.2
+end
+
+function CombatService.new(config, teamService, remotes)
+	local self = setmetatable({}, CombatService)
+	self.Config = config
+	self.TeamService = teamService
+	self.Remotes = remotes
+	self.PlayerState = {}
+	self.VehicleService = nil
+	return self
+end
+
+function CombatService:SetVehicleService(vehicleService)
+	self.VehicleService = vehicleService
+end
+
+function CombatService:_getState(player)
+	local state = self.PlayerState[player.UserId]
+	if not state then
+		state = {
+			LastShotAt = 0,
+			ReloadSerial = 0,
+		}
+		self.PlayerState[player.UserId] = state
+	end
+	return state
+end
+
+function CombatService:_resetAmmo(player)
+	local state = self:_getState(player)
+	state.ReloadSerial += 1
+	state.LastShotAt = 0
+	player:SetAttribute("Ammo", self.Config.Weapon.MagazineSize)
+	player:SetAttribute("MaxAmmo", self.Config.Weapon.MagazineSize)
+	player:SetAttribute("Reloading", false)
+end
+
+function CombatService:_getAliveHumanoid(player)
+	local character = player.Character
+	if not character then
+		return nil, nil
+	end
+
+	local humanoid = character:FindFirstChildOfClass("Humanoid")
+	local head = character:FindFirstChild("Head")
+	if not humanoid or humanoid.Health <= 0 or not head or not head:IsA("BasePart") then
+		return nil, nil
+	end
+
+	return humanoid, head
+end
+
+function CombatService:_isDrivingVehicle(humanoid)
+	local seat = humanoid.SeatPart
+	return seat ~= nil and seat:GetAttribute("VehicleId") ~= nil
+end
+
+function CombatService:_damageHumanoid(attacker, targetHumanoid, hitPart, baseDamage)
+	local targetCharacter = targetHumanoid.Parent
+	if not targetCharacter or not targetCharacter:IsA("Model") then
+		return false, false
+	end
+
+	local targetPlayer = Players:GetPlayerFromCharacter(targetCharacter)
+	if not targetPlayer or targetPlayer == attacker then
+		return false, false
+	end
+
+	local attackerTeamId = self.TeamService:GetTeamId(attacker)
+	local targetTeamId = self.TeamService:GetTeamId(targetPlayer)
+	if not attackerTeamId or attackerTeamId == targetTeamId then
+		return false, false
+	end
+
+	local damage = baseDamage
+	if hitPart.Name == "Head" then
+		damage *= self.Config.Weapon.HeadshotMultiplier
+	end
+
+	local healthBefore = targetHumanoid.Health
+	if healthBefore <= 0 then
+		return false, false
+	end
+
+	targetHumanoid:TakeDamage(damage)
+	local dealtDamage = targetHumanoid.Health < healthBefore
+	local killed = dealtDamage and targetHumanoid.Health <= 0
+	if killed then
+		attacker:SetAttribute("Kills", (attacker:GetAttribute("Kills") or 0) + 1)
+	end
+	return dealtDamage, killed
+end
+
+function CombatService:_fireWeapon(player, direction)
+	if not isValidDirection(direction) then
+		return
+	end
+
+	local humanoid, head = self:_getAliveHumanoid(player)
+	if not humanoid or not head or self:_isDrivingVehicle(humanoid) then
+		return
+	end
+
+	local state = self:_getState(player)
+	local now = os.clock()
+	if now - state.LastShotAt < self.Config.Weapon.FireInterval then
+		return
+	end
+	if player:GetAttribute("Reloading") == true then
+		return
+	end
+
+	local ammo = player:GetAttribute("Ammo")
+	if typeof(ammo) ~= "number" or ammo <= 0 then
+		return
+	end
+
+	state.LastShotAt = now
+	player:SetAttribute("Ammo", ammo - 1)
+
+	local unitDirection = direction.Unit
+	local origin = head.Position + unitDirection * 1.5
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = { player.Character }
+	params.IgnoreWater = true
+
+	local result = Workspace:Raycast(origin, unitDirection * self.Config.Weapon.Range, params)
+	local hitPosition = origin + unitDirection * self.Config.Weapon.Range
+	local hitConfirmed = false
+	local killed = false
+
+	if result then
+		hitPosition = result.Position
+		local hitModel = result.Instance:FindFirstAncestorOfClass("Model")
+		local targetHumanoid = hitModel and hitModel:FindFirstChildOfClass("Humanoid")
+		if targetHumanoid then
+			hitConfirmed, killed = self:_damageHumanoid(player, targetHumanoid, result.Instance, self.Config.Weapon.Damage)
+		elseif self.VehicleService then
+			local attackerTeamId = self.TeamService:GetTeamId(player)
+			if attackerTeamId then
+				hitConfirmed = self.VehicleService:DamageFromPart(result.Instance, self.Config.Weapon.Damage * 0.45, attackerTeamId, player)
+			end
+		end
+	end
+
+	local teamId = self.TeamService:GetTeamId(player) or 0
+	self.Remotes.ShotFX:FireAllClients(origin, hitPosition, teamId, "Rifle")
+	if hitConfirmed then
+		self.Remotes.HitConfirm:FireClient(player, killed)
+	end
+end
+
+function CombatService:_reloadWeapon(player)
+	local humanoid = self:_getAliveHumanoid(player)
+	if not humanoid or self:_isDrivingVehicle(humanoid) then
+		return
+	end
+
+	local ammo = player:GetAttribute("Ammo")
+	if typeof(ammo) ~= "number" or ammo >= self.Config.Weapon.MagazineSize then
+		return
+	end
+	if player:GetAttribute("Reloading") == true then
+		return
+	end
+
+	local state = self:_getState(player)
+	state.ReloadSerial += 1
+	local reloadSerial = state.ReloadSerial
+	player:SetAttribute("Reloading", true)
+
+	task.delay(self.Config.Weapon.ReloadSeconds, function()
+		if not player.Parent then
+			return
+		end
+		local currentState = self:_getState(player)
+		if currentState.ReloadSerial ~= reloadSerial then
+			return
+		end
+		local aliveHumanoid = self:_getAliveHumanoid(player)
+		if aliveHumanoid then
+			player:SetAttribute("Ammo", self.Config.Weapon.MagazineSize)
+		end
+		player:SetAttribute("Reloading", false)
+	end)
+end
+
+function CombatService:_setupPlayer(player)
+	self:_getState(player)
+	self:_resetAmmo(player)
+	player.CharacterAdded:Connect(function()
+		self:_resetAmmo(player)
+	end)
+end
+
+function CombatService:ResetPlayers()
+	for _, player in Players:GetPlayers() do
+		self:_resetAmmo(player)
+	end
+end
+
+function CombatService:Start()
+	self.Remotes.FireWeapon.OnServerEvent:Connect(function(player, direction)
+		self:_fireWeapon(player, direction)
+	end)
+
+	self.Remotes.ReloadWeapon.OnServerEvent:Connect(function(player)
+		self:_reloadWeapon(player)
+	end)
+
+	Players.PlayerAdded:Connect(function(player)
+		self:_setupPlayer(player)
+	end)
+
+	Players.PlayerRemoving:Connect(function(player)
+		self.PlayerState[player.UserId] = nil
+	end)
+
+	for _, player in Players:GetPlayers() do
+		self:_setupPlayer(player)
+	end
+end
+
+return CombatService
+]]></ProtectedString>
+						<string name="ScriptGuid">{69C5B1FF-098F-412C-BDE7-FAE7E68C8B76}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">CombatService</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003c8</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="11">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!strict
+
+local Workspace = game:GetService("Workspace")
+
+local MapService = {}
+MapService.__index = MapService
+
+local function createPart(parent, name, size, cframe, color, material)
+	local part = Instance.new("Part")
+	part.Name = name
+	part.Size = size
+	part.CFrame = cframe
+	part.Color = color
+	part.Material = material or Enum.Material.SmoothPlastic
+	part.Anchored = true
+	part.TopSurface = Enum.SurfaceType.Smooth
+	part.BottomSurface = Enum.SurfaceType.Smooth
+	part.Parent = parent
+	return part
+end
+
+local function createBillboard(parent, text, color, offset)
+	local billboard = Instance.new("BillboardGui")
+	billboard.Name = "WorldLabel"
+	billboard.Size = UDim2.fromOffset(330, 68)
+	billboard.StudsOffsetWorldSpace = offset or Vector3.new(0, 12, 0)
+	billboard.AlwaysOnTop = true
+	billboard.MaxDistance = 550
+	billboard.Parent = parent
+
+	local label = Instance.new("TextLabel")
+	label.BackgroundColor3 = Color3.fromRGB(12, 16, 24)
+	label.BackgroundTransparency = 0.18
+	label.BorderSizePixel = 0
+	label.Size = UDim2.fromScale(1, 1)
+	label.Font = Enum.Font.GothamBold
+	label.Text = text
+	label.TextColor3 = color
+	label.TextScaled = true
+	label.Parent = billboard
+
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, 8)
+	corner.Parent = label
+	return label
+end
+
+function MapService.new(config, gameState)
+	local self = setmetatable({}, MapService)
+	self.Config = config
+	self.GameState = gameState
+	self.Bases = {}
+	self.ReinforcementSpawns = {}
+	self.Runtime = nil
+	return self
+end
+
+function MapService:_buildCenter(runtime)
+	local center = Instance.new("Folder")
+	center.Name = "CentralFort"
+	center.Parent = runtime
+
+	createPart(center, "CenterPad", Vector3.new(230, 3, 230), CFrame.new(0, 1.5, 0), Color3.fromRGB(92, 92, 88), Enum.Material.Concrete)
+
+	for index = 1, 12 do
+		local angle = (index / 12) * math.pi * 2
+		local radius = if index % 2 == 0 then 76 else 44
+		local position = Vector3.new(math.cos(angle) * radius, 8, math.sin(angle) * radius)
+		local height = if index % 3 == 0 then 24 else 13
+		createPart(
+			center,
+			"Cover" .. index,
+			Vector3.new(18, height, 10),
+			CFrame.lookAt(position, Vector3.new(0, position.Y, 0)),
+			Color3.fromRGB(66, 71, 77),
+			Enum.Material.Metal
+		)
+	end
+
+	local tower = createPart(center, "RadarTower", Vector3.new(12, 70, 12), CFrame.new(0, 36.5, 0), Color3.fromRGB(52, 56, 62), Enum.Material.Metal)
+	createBillboard(tower, "中央交战区", Color3.fromRGB(238, 238, 238), Vector3.new(0, 44, 0))
+end
+
+function MapService:_buildRoad(runtime, basePosition)
+	local center = Vector3.new(0, 0.3, 0)
+	local start = Vector3.new(basePosition.X, 0.3, basePosition.Z)
+	local midpoint = (start + center) / 2
+	local distance = (center - start).Magnitude
+	createPart(
+		runtime,
+		"Road",
+		Vector3.new(34, 0.6, distance),
+		CFrame.lookAt(midpoint, center),
+		Color3.fromRGB(58, 59, 61),
+		Enum.Material.Asphalt
+	)
+end
+
+function MapService:_buildBase(runtime, baseData, basesState)
+	local teamData = self.Config.TeamById[baseData.InitialTeamId]
+	local baseModel = Instance.new("Model")
+	baseModel.Name = baseData.Id
+	baseModel:SetAttribute("BaseId", baseData.Id)
+	baseModel.Parent = runtime
+
+	local baseCFrame = CFrame.lookAt(baseData.Position, Vector3.new(0, 0, 0))
+	local pad = createPart(
+		baseModel,
+		"BasePad",
+		Vector3.new(210, 2, 180),
+		baseCFrame * CFrame.new(0, 1, 8),
+		Color3.fromRGB(108, 108, 102),
+		Enum.Material.Concrete
+	)
+	baseModel.PrimaryPart = pad
+
+	local captureZone = createPart(
+		baseModel,
+		"CaptureZone",
+		Vector3.new(0.55, self.Config.Map.CaptureRadius * 2, self.Config.Map.CaptureRadius * 2),
+		CFrame.new(baseData.Position + Vector3.new(0, 0.35, 0)) * CFrame.Angles(0, 0, math.rad(90)),
+		teamData.Color,
+		Enum.Material.Neon
+	)
+	captureZone.Shape = Enum.PartType.Cylinder
+	captureZone.CanCollide = false
+	captureZone.CanTouch = false
+	captureZone.Transparency = 0.72
+
+	local pole = createPart(baseModel, "FlagPole", Vector3.new(1, 34, 1), CFrame.new(baseData.Position + Vector3.new(0, 17, 0)), Color3.fromRGB(210, 210, 210), Enum.Material.Metal)
+	local flag = createPart(baseModel, "Flag", Vector3.new(1, 10, 18), CFrame.new(baseData.Position + Vector3.new(0, 27, -8.5)), teamData.Color, Enum.Material.Fabric)
+	flag.CanCollide = false
+	local worldLabel = createBillboard(pole, baseData.DisplayName, teamData.Color, Vector3.new(0, 27, 0))
+
+	local spawnLocation = Instance.new("SpawnLocation")
+	spawnLocation.Name = "OwnedSpawn"
+	spawnLocation.Size = Vector3.new(18, 1, 18)
+	spawnLocation.CFrame = baseCFrame * CFrame.new(0, 2.5, 54)
+	spawnLocation.Anchored = true
+	spawnLocation.CanCollide = true
+	spawnLocation.Neutral = false
+	spawnLocation.TeamColor = BrickColor.new(teamData.BrickColor)
+	spawnLocation.Duration = self.Config.Player.SpawnProtectionSeconds
+	spawnLocation.Color = teamData.Color
+	spawnLocation.Transparency = 0.25
+	spawnLocation.Material = Enum.Material.Neon
+	spawnLocation.Parent = baseModel
+
+	local reinforcement = Instance.new("SpawnLocation")
+	reinforcement.Name = "ReinforcementSpawn"
+	reinforcement.Size = Vector3.new(18, 1, 18)
+	reinforcement.CFrame = baseCFrame * CFrame.new(0, 3, 120)
+	reinforcement.Anchored = true
+	reinforcement.Neutral = true
+	reinforcement.Duration = self.Config.Player.SpawnProtectionSeconds
+	reinforcement.Color = teamData.Color
+	reinforcement.Transparency = 0.45
+	reinforcement.Material = Enum.Material.Neon
+	reinforcement.Parent = baseModel
+	self.ReinforcementSpawns[baseData.InitialTeamId] = reinforcement
+
+	local runway = createPart(
+		baseModel,
+		"Runway",
+		Vector3.new(44, 1, 205),
+		baseCFrame * CFrame.new(64, 1.2, 46),
+		Color3.fromRGB(46, 48, 52),
+		Enum.Material.Asphalt
+	)
+	runway:SetAttribute("Runway", true)
+
+	for index = -2, 2 do
+		local x = index * 35
+		createPart(
+			baseModel,
+			"DefensiveWall" .. tostring(index),
+			Vector3.new(22, 11, 5),
+			baseCFrame * CFrame.new(x, 6.5, -64),
+			Color3.fromRGB(75, 78, 82),
+			Enum.Material.Concrete
+		)
+	end
+
+	for index = 1, 7 do
+		local angle = (index / 7) * math.pi * 2
+		local localPosition = Vector3.new(math.cos(angle) * 68, 5, math.sin(angle) * 58)
+		createPart(
+			baseModel,
+			"Cover" .. index,
+			Vector3.new(12, 9, 18),
+			baseCFrame * CFrame.new(localPosition),
+			Color3.fromRGB(72, 75, 80),
+			Enum.Material.Metal
+		)
+	end
+
+	local baseState = Instance.new("Folder")
+	baseState.Name = baseData.Id
+	baseState:SetAttribute("DisplayName", baseData.DisplayName)
+	baseState:SetAttribute("OwnerTeamId", baseData.InitialTeamId)
+	baseState:SetAttribute("CaptureTeamId", 0)
+	baseState:SetAttribute("CaptureProgress", 0)
+	baseState:SetAttribute("Contested", false)
+	baseState.Parent = basesState
+
+	local baseRecord = {
+		Id = baseData.Id,
+		DisplayName = baseData.DisplayName,
+		InitialTeamId = baseData.InitialTeamId,
+		OwnerTeamId = baseData.InitialTeamId,
+		Position = baseData.Position,
+		Model = baseModel,
+		CaptureZone = captureZone,
+		Flag = flag,
+		WorldLabel = worldLabel,
+		SpawnLocation = spawnLocation,
+		ReinforcementSpawn = reinforcement,
+		TankSpawnCFrame = baseCFrame * CFrame.new(-54, 5, 42),
+		JetSpawnCFrame = baseCFrame * CFrame.new(64, 7, 84),
+		StateFolder = baseState,
+	}
+
+	self.Bases[baseData.Id] = baseRecord
+	return baseRecord
+end
+
+function MapService:Build()
+	local oldRuntime = Workspace:FindFirstChild("TriFrontRuntime")
+	if oldRuntime then
+		oldRuntime:Destroy()
+	end
+
+	local runtime = Instance.new("Folder")
+	runtime.Name = "TriFrontRuntime"
+	runtime.Parent = Workspace
+	self.Runtime = runtime
+
+	local oldBasesState = self.GameState:FindFirstChild("Bases")
+	if oldBasesState then
+		oldBasesState:Destroy()
+	end
+
+	local basesState = Instance.new("Folder")
+	basesState.Name = "Bases"
+	basesState.Parent = self.GameState
+
+	local ground = createPart(
+		runtime,
+		"Ground",
+		Vector3.new(self.Config.Map.HalfSize * 2, self.Config.Map.GroundThickness, self.Config.Map.HalfSize * 2),
+		CFrame.new(0, -self.Config.Map.GroundThickness / 2, 0),
+		Color3.fromRGB(78, 111, 63),
+		Enum.Material.Grass
+	)
+	ground.Locked = true
+
+	self:_buildCenter(runtime)
+	for _, baseData in self.Config.Bases do
+		self:_buildRoad(runtime, baseData.Position)
+		self:_buildBase(runtime, baseData, basesState)
+	end
+
+	for ring = 1, 3 do
+		for index = 1, 18 do
+			local angle = ((index + ring * 0.35) / 18) * math.pi * 2
+			local radius = 225 + ring * 115
+			local position = Vector3.new(math.cos(angle) * radius, 5, math.sin(angle) * radius)
+			createPart(
+				runtime,
+				"FieldCover",
+				Vector3.new(10 + ring * 2, 8 + (index % 3) * 4, 18),
+				CFrame.new(position) * CFrame.Angles(0, angle, 0),
+				Color3.fromRGB(89, 86, 75),
+				Enum.Material.Slate
+			)
+		end
+	end
+end
+
+function MapService:GetBases()
+	return self.Bases
+end
+
+function MapService:GetSpawnForTeam(teamId)
+	local owned = {}
+	for _, baseRecord in self.Bases do
+		if baseRecord.OwnerTeamId == teamId then
+			table.insert(owned, baseRecord.SpawnLocation)
+		end
+	end
+
+	if #owned > 0 then
+		return owned[math.random(1, #owned)]
+	end
+
+	return self.ReinforcementSpawns[teamId]
+end
+
+function MapService:SetBaseOwner(baseId, teamId)
+	local baseRecord = self.Bases[baseId]
+	local teamData = self.Config.TeamById[teamId]
+	if not baseRecord or not teamData then
+		return
+	end
+
+	baseRecord.OwnerTeamId = teamId
+	baseRecord.StateFolder:SetAttribute("OwnerTeamId", teamId)
+	baseRecord.CaptureZone.Color = teamData.Color
+	baseRecord.Flag.Color = teamData.Color
+	baseRecord.WorldLabel.TextColor3 = teamData.Color
+	baseRecord.SpawnLocation.TeamColor = BrickColor.new(teamData.BrickColor)
+	baseRecord.SpawnLocation.Color = teamData.Color
+end
+
+function MapService:SetCaptureState(baseId, captureTeamId, progress, contested)
+	local baseRecord = self.Bases[baseId]
+	if not baseRecord then
+		return
+	end
+
+	baseRecord.StateFolder:SetAttribute("CaptureTeamId", captureTeamId)
+	baseRecord.StateFolder:SetAttribute("CaptureProgress", math.floor(math.clamp(progress, 0, 1) * 100 + 0.5))
+	baseRecord.StateFolder:SetAttribute("Contested", contested)
+end
+
+return MapService
+
+]]></ProtectedString>
+						<string name="ScriptGuid">{ACB03FD7-ED1A-48E7-9492-43D6E5B14925}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">MapService</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003c9</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="12">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!strict
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local StudioTestService = game:GetService("StudioTestService")
+
+local RoundService = {}
+RoundService.__index = RoundService
+
+local function isMultiplayerSmokeTest()
+	if not RunService:IsStudio() then
+		return false
+	end
+	local ok, args = pcall(function()
+		return StudioTestService:GetTestArgs()
+	end)
+	return ok and (
+		args == "TriFrontMultiplayerSmoke"
+		or (typeof(args) == "table" and args.Protocol == "TriFrontMultiplayerSmoke")
+	)
+end
+
+function RoundService.new(config, gameState, mapService, teamService, captureService, combatService, vehicleService, remotes)
+	local self = setmetatable({}, RoundService)
+	self.Config = config
+	self.GameState = gameState
+	self.MapService = mapService
+	self.TeamService = teamService
+	self.CaptureService = captureService
+	self.CombatService = combatService
+	self.VehicleService = vehicleService
+	self.Remotes = remotes
+	self.RoundNumber = 1
+	self.RoundToken = 0
+	self.VictoryLocked = false
+	local accelerated = isMultiplayerSmokeTest()
+	self.Timing = {
+		VictoryDisplaySeconds = if accelerated then 0.8 else config.Round.VictoryDisplaySeconds,
+		ResetDelaySeconds = if accelerated then 0.4 else config.Round.ResetDelaySeconds,
+	}
+	return self
+end
+
+function RoundService:_announce(message, duration)
+	self.Remotes.Announcement:FireAllClients(message, duration or 3)
+end
+
+function RoundService:_findWinner()
+	local ownerId = nil
+	for _, baseRecord in self.MapService:GetBases() do
+		if not ownerId then
+			ownerId = baseRecord.OwnerTeamId
+		elseif baseRecord.OwnerTeamId ~= ownerId then
+			return nil
+		end
+	end
+	return ownerId
+end
+
+function RoundService:_resetRound(token)
+	if token ~= self.RoundToken then
+		return
+	end
+
+	self.GameState:SetAttribute("RoundPhase", "Resetting")
+	self.CaptureService:ResetBases()
+	self.VehicleService:ResetAll()
+	self.TeamService:RefreshAllSpawns()
+	self.CombatService:ResetPlayers()
+
+	for _, player in Players:GetPlayers() do
+		self.TeamService:RefreshPlayerSpawn(player)
+		task.spawn(function()
+			if player.Parent then
+				player:LoadCharacterAsync()
+			end
+		end)
+	end
+
+	task.wait(self.Timing.ResetDelaySeconds)
+	if token ~= self.RoundToken then
+		return
+	end
+
+	self.RoundNumber += 1
+	self.GameState:SetAttribute("RoundNumber", self.RoundNumber)
+	self.GameState:SetAttribute("WinnerTeamId", 0)
+	self.GameState:SetAttribute("RoundPhase", "Active")
+	self.VictoryLocked = false
+	self.CaptureService:SetEnabled(true)
+	self:_announce("新一轮开始：占领全部三座基地", 4)
+end
+
+function RoundService:_declareVictory(teamId)
+	if self.VictoryLocked then
+		return
+	end
+	self.VictoryLocked = true
+	self.RoundToken += 1
+	local token = self.RoundToken
+
+	local teamData = self.Config.TeamById[teamId]
+	self.CaptureService:SetEnabled(false)
+	self.GameState:SetAttribute("WinnerTeamId", teamId)
+	self.GameState:SetAttribute("RoundPhase", "Victory")
+	self:_announce(teamData.Name .. " 控制了全部基地，取得胜利！", self.Timing.VictoryDisplaySeconds)
+
+	task.delay(self.Timing.VictoryDisplaySeconds, function()
+		self:_resetRound(token)
+	end)
+end
+
+function RoundService:OnBaseCaptured(baseId, teamId)
+	local baseRecord = self.MapService:GetBases()[baseId]
+	local teamData = self.Config.TeamById[teamId]
+	if not baseRecord or not teamData then
+		return
+	end
+
+	self.VehicleService:SetBaseOwner(baseId, teamId)
+	self.TeamService:RefreshAllSpawns()
+	self:_announce(teamData.Name .. " 占领了 " .. baseRecord.DisplayName, 3)
+
+	local winnerId = self:_findWinner()
+	if winnerId then
+		self:_declareVictory(winnerId)
+	end
+end
+
+function RoundService:Start()
+	self.GameState:SetAttribute("RoundNumber", self.RoundNumber)
+	self.GameState:SetAttribute("WinnerTeamId", 0)
+	self.GameState:SetAttribute("RoundPhase", "Active")
+	self.CaptureService:SetCapturedCallback(function(baseId, teamId)
+		self:OnBaseCaptured(baseId, teamId)
+	end)
+	self:_announce("占领全部三座基地即可获胜", 5)
+end
+
+return RoundService
+]]></ProtectedString>
+						<string name="ScriptGuid">{360968C8-CB4A-4813-BD39-01451A42828D}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">RoundService</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003ca</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="13">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!strict
+
+local Players = game:GetService("Players")
+local Teams = game:GetService("Teams")
+local Debris = game:GetService("Debris")
+
+local TeamService = {}
+TeamService.__index = TeamService
+
+function TeamService.new(config)
+	local self = setmetatable({}, TeamService)
+	self.Config = config
+	self.TeamsById = {}
+	self.SpawnProvider = nil
+	self.JoinSequence = 0
+	return self
+end
+
+function TeamService:CreateTeams()
+	for _, teamData in self.Config.Teams do
+		local team = Teams:FindFirstChild(teamData.Key)
+		if not team or not team:IsA("Team") then
+			team = Instance.new("Team")
+			team.Name = teamData.Key
+			team.Parent = Teams
+		end
+
+		team.AutoAssignable = false
+		team.TeamColor = BrickColor.new(teamData.BrickColor)
+		team:SetAttribute("FactionId", teamData.Id)
+		team:SetAttribute("DisplayName", teamData.Name)
+		self.TeamsById[teamData.Id] = team
+	end
+end
+
+function TeamService:GetTeamId(player)
+	local team = player.Team
+	if not team then
+		return nil
+	end
+
+	local factionId = team:GetAttribute("FactionId")
+	if typeof(factionId) == "number" then
+		return factionId
+	end
+
+	return nil
+end
+
+function TeamService:GetTeamById(teamId)
+	return self.TeamsById[teamId]
+end
+
+function TeamService:AssignBalancedTeam(player)
+	local counts = {}
+	local smallest = math.huge
+	for _, teamData in self.Config.Teams do
+		local team = self.TeamsById[teamData.Id]
+		local count = #team:GetPlayers()
+		counts[teamData.Id] = count
+		smallest = math.min(smallest, count)
+	end
+
+	local candidates = {}
+	for _, teamData in self.Config.Teams do
+		if counts[teamData.Id] == smallest then
+			table.insert(candidates, teamData.Id)
+		end
+	end
+
+	self.JoinSequence += 1
+	local selectedId = candidates[((self.JoinSequence - 1) % #candidates) + 1]
+	player.Team = self.TeamsById[selectedId]
+	player.Neutral = false
+	player:SetAttribute("FactionId", selectedId)
+	player:SetAttribute("Kills", player:GetAttribute("Kills") or 0)
+	player:SetAttribute("Deaths", player:GetAttribute("Deaths") or 0)
+	self:RefreshPlayerSpawn(player)
+end
+
+function TeamService:SetSpawnProvider(provider)
+	self.SpawnProvider = provider
+	self:RefreshAllSpawns()
+end
+
+function TeamService:RefreshPlayerSpawn(player)
+	if not self.SpawnProvider then
+		return
+	end
+
+	local teamId = self:GetTeamId(player)
+	if not teamId then
+		return
+	end
+
+	local spawnLocation = self.SpawnProvider(teamId)
+	if spawnLocation and spawnLocation:IsA("SpawnLocation") then
+		player.RespawnLocation = spawnLocation
+	end
+end
+
+function TeamService:RefreshAllSpawns()
+	for _, player in Players:GetPlayers() do
+		self:RefreshPlayerSpawn(player)
+	end
+end
+
+function TeamService:_setupCharacter(player, character)
+	self:RefreshPlayerSpawn(player)
+
+	local humanoid = character:WaitForChild("Humanoid", 8)
+	if humanoid and humanoid:IsA("Humanoid") then
+		humanoid.WalkSpeed = self.Config.Player.WalkSpeed
+		humanoid.JumpPower = self.Config.Player.JumpPower
+
+		humanoid.Died:Once(function()
+			player:SetAttribute("Deaths", (player:GetAttribute("Deaths") or 0) + 1)
+			self:RefreshPlayerSpawn(player)
+		end)
+	end
+
+	local forceField = Instance.new("ForceField")
+	forceField.Visible = false
+	forceField.Parent = character
+	Debris:AddItem(forceField, self.Config.Player.SpawnProtectionSeconds)
+end
+
+function TeamService:_setupPlayer(player)
+	if not self:GetTeamId(player) then
+		self:AssignBalancedTeam(player)
+	else
+		self:RefreshPlayerSpawn(player)
+	end
+
+	player.CharacterAdded:Connect(function(character)
+		self:_setupCharacter(player, character)
+	end)
+
+	if player.Character then
+		task.defer(function()
+			self:_setupCharacter(player, player.Character)
+		end)
+	end
+end
+
+function TeamService:Start()
+	Players.PlayerAdded:Connect(function(player)
+		self:_setupPlayer(player)
+	end)
+
+	for _, player in Players:GetPlayers() do
+		self:_setupPlayer(player)
+	end
+end
+
+return TeamService
+
+]]></ProtectedString>
+						<string name="ScriptGuid">{5B0A09CD-88A1-427C-9B59-AC1A1752EE9D}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">TeamService</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003cb</UniqueId>
+					</Properties>
+				</Item>
+				<Item class="ModuleScript" referent="14">
+					<Properties>
+						<Content name="LinkedSource"><null></null></Content>
+						<ProtectedString name="Source"><![CDATA[--!strict
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local Workspace = game:GetService("Workspace")
+
+local VehicleService = {}
+VehicleService.__index = VehicleService
+
+local function isFiniteNumber(value)
+	return typeof(value) == "number" and value == value and math.abs(value) < 1e7
+end
+
+local function isValidDirection(direction)
+	return typeof(direction) == "Vector3"
+		and isFiniteNumber(direction.X)
+		and isFiniteNumber(direction.Y)
+		and isFiniteNumber(direction.Z)
+		and direction.Magnitude > 0.8
+		and direction.Magnitude < 1.2
+end
+
+local function createPart(parent, name, size, cframe, color, material, canCollide)
+	local part = Instance.new("Part")
+	part.Name = name
+	part.Size = size
+	part.CFrame = cframe
+	part.Color = color
+	part.Material = material or Enum.Material.Metal
+	part.Anchored = true
+	part.CanCollide = canCollide ~= false
+	part.TopSurface = Enum.SurfaceType.Smooth
+	part.BottomSurface = Enum.SurfaceType.Smooth
+	part.Parent = parent
+	return part
+end
+
+local function createMuzzle(parent, cframe)
+	local muzzle = createPart(parent, "Muzzle", Vector3.new(0.4, 0.4, 0.4), cframe, Color3.new(1, 1, 1), Enum.Material.Neon, false)
+	muzzle.Transparency = 1
+	muzzle.CanTouch = false
+	muzzle.CanQuery = false
+	return muzzle
+end
+
+function VehicleService.new(config, mapService, teamService, remotes)
+	local self = setmetatable({}, VehicleService)
+	self.Config = config
+	self.MapService = mapService
+	self.TeamService = teamService
+	self.Remotes = remotes
+	self.Vehicles = {}
+	self.SlotVehicles = {}
+	self.NextVehicleId = 0
+	self.Generation = 0
+	self.Started = false
+	return self
+end
+
+function VehicleService:_nextId()
+	self.NextVehicleId += 1
+	return "VEH-" .. tostring(self.NextVehicleId)
+end
+
+function VehicleService:_createSeat(model, cframe, vehicleType, vehicleId, teamId)
+	local seat = Instance.new("VehicleSeat")
+	seat.Name = "DriverSeat"
+	seat.Size = Vector3.new(3.4, 1.2, 4.2)
+	seat.CFrame = cframe
+	seat.Anchored = true
+	seat.CanCollide = true
+	seat.CanTouch = false
+	seat.Material = Enum.Material.SmoothPlastic
+	seat.Color = self.Config.TeamById[teamId].Color
+	seat:SetAttribute("FactionTint", true)
+	seat:SetAttribute("VehicleId", vehicleId)
+	seat:SetAttribute("VehicleType", vehicleType)
+	seat:SetAttribute("TeamId", teamId)
+	seat.Parent = model
+	return seat
+end
+
+function VehicleService:_createVehicleLabel(root, vehicleType, teamId, health)
+	local billboard = Instance.new("BillboardGui")
+	billboard.Name = "VehicleLabel"
+	billboard.Size = UDim2.fromOffset(230, 42)
+	billboard.StudsOffsetWorldSpace = Vector3.new(0, 7, 0)
+	billboard.AlwaysOnTop = true
+	billboard.MaxDistance = 170
+	billboard.Parent = root
+
+	local label = Instance.new("TextLabel")
+	label.BackgroundColor3 = Color3.fromRGB(10, 14, 20)
+	label.BackgroundTransparency = 0.28
+	label.BorderSizePixel = 0
+	label.Size = UDim2.fromScale(1, 1)
+	label.Font = Enum.Font.GothamBold
+	label.TextColor3 = self.Config.TeamById[teamId].Color
+	label.TextScaled = true
+	label.Parent = billboard
+
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, 6)
+	corner.Parent = label
+
+	label.Text = string.format("%s  %d HP", vehicleType == "Tank" and "坦克" or "战斗机", health)
+	return label
+end
+
+function VehicleService:_tagParts(model, vehicleId)
+	for _, descendant in model:GetDescendants() do
+		if descendant:IsA("BasePart") then
+			descendant:SetAttribute("VehicleId", vehicleId)
+		end
+	end
+end
+
+function VehicleService:_makePrompt(state)
+	local prompt = Instance.new("ProximityPrompt")
+	prompt.Name = "EnterVehicle"
+	prompt.ActionText = state.Type == "Tank" and "驾驶坦克" or "驾驶战斗机"
+	prompt.ObjectText = self.Config.TeamById[state.TeamId].Name
+	prompt.KeyboardKeyCode = Enum.KeyCode.E
+	prompt.HoldDuration = 0.15
+	prompt.MaxActivationDistance = 14
+	prompt.RequiresLineOfSight = false
+	prompt.Parent = state.Seat
+	state.Prompt = prompt
+
+	prompt.Triggered:Connect(function(player)
+		if not state.Alive or state.Seat.Occupant then
+			return
+		end
+		if self.TeamService:GetTeamId(player) ~= state.TeamId then
+			self.Remotes.Announcement:FireClient(player, "该载具属于敌方基地", 2)
+			return
+		end
+
+		local character = player.Character
+		local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+		if humanoid and humanoid.Health > 0 then
+			state.Seat:Sit(humanoid)
+		end
+	end)
+end
+
+function VehicleService:_buildTank(baseRecord, teamId)
+	local vehicleId = self:_nextId()
+	local spawnCFrame = baseRecord.TankSpawnCFrame
+	local color = self.Config.TeamById[teamId].Color
+	local model = Instance.new("Model")
+	model.Name = vehicleId .. "_Tank"
+	model:SetAttribute("VehicleId", vehicleId)
+	model:SetAttribute("VehicleType", "Tank")
+	model:SetAttribute("BaseId", baseRecord.Id)
+	model:SetAttribute("TeamId", teamId)
+	model.Parent = self.MapService.Runtime
+
+	local root = createPart(model, "Chassis", Vector3.new(12, 3.2, 18), spawnCFrame, color, Enum.Material.Metal, true)
+	root:SetAttribute("FactionTint", true)
+	model.PrimaryPart = root
+
+	createPart(model, "LeftTrack", Vector3.new(3.2, 2.4, 19.5), spawnCFrame * CFrame.new(-7, -1, 0), Color3.fromRGB(31, 33, 35), Enum.Material.DiamondPlate, true)
+	createPart(model, "RightTrack", Vector3.new(3.2, 2.4, 19.5), spawnCFrame * CFrame.new(7, -1, 0), Color3.fromRGB(31, 33, 35), Enum.Material.DiamondPlate, true)
+	createPart(model, "FrontArmor", Vector3.new(11, 2.5, 3), spawnCFrame * CFrame.new(0, 1, -9), color:Lerp(Color3.new(0, 0, 0), 0.18), Enum.Material.Metal, true):SetAttribute("FactionTint", true)
+
+	local seat = self:_createSeat(model, spawnCFrame * CFrame.new(0, 2.8, 4), "Tank", vehicleId, teamId)
+
+	local turret = Instance.new("Model")
+	turret.Name = "Turret"
+	turret.Parent = model
+	local turretBaseCFrame = spawnCFrame * CFrame.new(0, 3.6, -1)
+	local turretBase = createPart(turret, "TurretBase", Vector3.new(8, 2.5, 8), turretBaseCFrame, color, Enum.Material.Metal, true)
+	turretBase:SetAttribute("FactionTint", true)
+	turret.PrimaryPart = turretBase
+	local barrel = createPart(turret, "Barrel", Vector3.new(1.25, 1.25, 12), turretBaseCFrame * CFrame.new(0, 0.3, -8.2), Color3.fromRGB(54, 58, 61), Enum.Material.Metal, false)
+	barrel:SetAttribute("FactionTint", false)
+	local muzzle = createMuzzle(turret, turretBaseCFrame * CFrame.new(0, 0.3, -14.3))
+
+	local maxHealth = self.Config.Vehicles.Tank.MaxHealth
+	model:SetAttribute("Health", maxHealth)
+	model:SetAttribute("MaxHealth", maxHealth)
+	self:_tagParts(model, vehicleId)
+
+	local state = {
+		Id = vehicleId,
+		Type = "Tank",
+		BaseId = baseRecord.Id,
+		TeamId = teamId,
+		Model = model,
+		Root = root,
+		Seat = seat,
+		Turret = turret,
+		Muzzle = muzzle,
+		CFrame = spawnCFrame,
+		SpawnCFrame = spawnCFrame,
+		GroundY = spawnCFrame.Position.Y,
+		AimDirection = spawnCFrame.LookVector,
+		Health = maxHealth,
+		MaxHealth = maxHealth,
+		LastFireAt = -math.huge,
+		LastAimAt = 0,
+		LastInputAt = 0,
+		ControlThrottle = 0,
+		ControlSteer = 0,
+		Alive = true,
+	}
+	state.Label = self:_createVehicleLabel(root, "Tank", teamId, maxHealth)
+	self:_makePrompt(state)
+	return state
+end
+
+function VehicleService:_buildJet(baseRecord, teamId)
+	local vehicleId = self:_nextId()
+	local spawnCFrame = baseRecord.JetSpawnCFrame
+	local color = self.Config.TeamById[teamId].Color
+	local model = Instance.new("Model")
+	model.Name = vehicleId .. "_Jet"
+	model:SetAttribute("VehicleId", vehicleId)
+	model:SetAttribute("VehicleType", "Jet")
+	model:SetAttribute("BaseId", baseRecord.Id)
+	model:SetAttribute("TeamId", teamId)
+	model.Parent = self.MapService.Runtime
+
+	local root = createPart(model, "Fuselage", Vector3.new(5, 3.2, 22), spawnCFrame, color, Enum.Material.Metal, true)
+	root:SetAttribute("FactionTint", true)
+	model.PrimaryPart = root
+	local wings = createPart(model, "MainWings", Vector3.new(28, 1, 8), spawnCFrame * CFrame.new(0, 0, 2), color, Enum.Material.Metal, true)
+	wings:SetAttribute("FactionTint", true)
+	local tailWings = createPart(model, "TailWings", Vector3.new(13, 0.8, 4), spawnCFrame * CFrame.new(0, 1, 8), color, Enum.Material.Metal, true)
+	tailWings:SetAttribute("FactionTint", true)
+	local tail = createPart(model, "TailFin", Vector3.new(1, 7, 5), spawnCFrame * CFrame.new(0, 3.4, 7.5), color:Lerp(Color3.new(0, 0, 0), 0.12), Enum.Material.Metal, true)
+	tail:SetAttribute("FactionTint", true)
+	createPart(model, "Nose", Vector3.new(3.5, 2.4, 6), spawnCFrame * CFrame.new(0, 0, -13), Color3.fromRGB(64, 68, 72), Enum.Material.Metal, true)
+
+	local seat = self:_createSeat(model, spawnCFrame * CFrame.new(0, 2.4, 3.2), "Jet", vehicleId, teamId)
+	local canopy = createPart(model, "Canopy", Vector3.new(3.8, 2.2, 6), spawnCFrame * CFrame.new(0, 3.2, 1), Color3.fromRGB(74, 145, 178), Enum.Material.Glass, false)
+	canopy.Transparency = 0.38
+	local muzzle = createMuzzle(model, spawnCFrame * CFrame.new(0, 0, -16.5))
+
+	local maxHealth = self.Config.Vehicles.Jet.MaxHealth
+	model:SetAttribute("Health", maxHealth)
+	model:SetAttribute("MaxHealth", maxHealth)
+	self:_tagParts(model, vehicleId)
+
+	local state = {
+		Id = vehicleId,
+		Type = "Jet",
+		BaseId = baseRecord.Id,
+		TeamId = teamId,
+		Model = model,
+		Root = root,
+		Seat = seat,
+		Muzzle = muzzle,
+		CFrame = spawnCFrame,
+		SpawnCFrame = spawnCFrame,
+		AimDirection = spawnCFrame.LookVector,
+		Speed = self.Config.Vehicles.Jet.MinSpeed,
+		Health = maxHealth,
+		MaxHealth = maxHealth,
+		LastFireAt = -math.huge,
+		LastAimAt = 0,
+		LastInputAt = 0,
+		ControlThrottle = 0,
+		ControlSteer = 0,
+		Alive = true,
+	}
+	state.Label = self:_createVehicleLabel(root, "Jet", teamId, maxHealth)
+	self:_makePrompt(state)
+	return state
+end
+
+function VehicleService:_spawnSlot(baseId, vehicleType)
+	local baseRecord = self.MapService:GetBases()[baseId]
+	if not baseRecord then
+		return
+	end
+
+	self.SlotVehicles[baseId] = self.SlotVehicles[baseId] or {}
+	local currentId = self.SlotVehicles[baseId][vehicleType]
+	if currentId and self.Vehicles[currentId] then
+		return
+	end
+
+	local state = if vehicleType == "Tank"
+		then self:_buildTank(baseRecord, baseRecord.OwnerTeamId)
+		else self:_buildJet(baseRecord, baseRecord.OwnerTeamId)
+	self.Vehicles[state.Id] = state
+	self.SlotVehicles[baseId][vehicleType] = state.Id
+end
+
+function VehicleService:_setStateTeam(state, teamId)
+	state.TeamId = teamId
+	state.Model:SetAttribute("TeamId", teamId)
+	state.Seat:SetAttribute("TeamId", teamId)
+	local teamData = self.Config.TeamById[teamId]
+	for _, descendant in state.Model:GetDescendants() do
+		if descendant:IsA("BasePart") and descendant:GetAttribute("FactionTint") == true then
+			descendant.Color = teamData.Color
+		end
+	end
+	state.Label.TextColor3 = teamData.Color
+	state.Prompt.ObjectText = teamData.Name
+
+	local occupant = state.Seat.Occupant
+	if occupant then
+		local player = Players:GetPlayerFromCharacter(occupant.Parent)
+		if player and self.TeamService:GetTeamId(player) ~= teamId then
+			occupant.Sit = false
+		end
+	end
+end
+
+function VehicleService:SetBaseOwner(baseId, teamId)
+	for _, state in self.Vehicles do
+		if state.BaseId == baseId and state.Alive then
+			self:_setStateTeam(state, teamId)
+		end
+	end
+end
+
+function VehicleService:_stateForPlayer(player)
+	local character = player.Character
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	local seat = humanoid and humanoid.SeatPart
+	if not humanoid or not seat then
+		return nil
+	end
+
+	local vehicleId = seat:GetAttribute("VehicleId")
+	if typeof(vehicleId) ~= "string" then
+		return nil
+	end
+
+	local state = self.Vehicles[vehicleId]
+	if not state or not state.Alive or state.Seat ~= seat or state.Seat.Occupant ~= humanoid then
+		return nil
+	end
+	if self.TeamService:GetTeamId(player) ~= state.TeamId then
+		humanoid.Sit = false
+		return nil
+	end
+	return state
+end
+
+function VehicleService:_updateTank(state, deltaTime)
+	local occupant = state.Seat.Occupant
+	if occupant then
+		local player = Players:GetPlayerFromCharacter(occupant.Parent)
+		if not player or self.TeamService:GetTeamId(player) ~= state.TeamId then
+			occupant.Sit = false
+		else
+			local inputFresh = os.clock() - state.LastInputAt <= 0.35
+			local throttle = if inputFresh then state.ControlThrottle else 0
+			local steer = if inputFresh then state.ControlSteer else 0
+			local rotated = state.CFrame * CFrame.Angles(0, -steer * self.Config.Vehicles.Tank.TurnRate * deltaTime, 0)
+			local displacement = rotated.LookVector * throttle * self.Config.Vehicles.Tank.Speed * deltaTime
+			if displacement.Magnitude > 0.01 then
+				local params = RaycastParams.new()
+				params.FilterType = Enum.RaycastFilterType.Exclude
+				params.FilterDescendantsInstances = { state.Model }
+				params.RespectCanCollide = true
+				local blocked = Workspace:Blockcast(rotated, Vector3.new(16, 4, 20), displacement, params)
+				if blocked then
+					displacement = Vector3.zero
+				end
+			end
+			local newPosition = rotated.Position + displacement
+			local boundary = self.Config.Map.WorldBoundary
+			newPosition = Vector3.new(math.clamp(newPosition.X, -boundary, boundary), state.GroundY, math.clamp(newPosition.Z, -boundary, boundary))
+			local _, yaw = rotated:ToOrientation()
+			state.CFrame = CFrame.new(newPosition) * CFrame.Angles(0, yaw, 0)
+			state.Model:PivotTo(state.CFrame)
+		end
+	end
+
+	local aim = state.AimDirection
+	if not isValidDirection(aim) then
+		aim = state.CFrame.LookVector
+	end
+	local turretPosition = (state.CFrame * CFrame.new(0, 3.6, -1)).Position
+	state.Turret:PivotTo(CFrame.lookAt(turretPosition, turretPosition + aim.Unit))
+end
+
+function VehicleService:_updateJet(state, deltaTime)
+	local occupant = state.Seat.Occupant
+	if not occupant then
+		return
+	end
+
+	local player = Players:GetPlayerFromCharacter(occupant.Parent)
+	if not player or self.TeamService:GetTeamId(player) ~= state.TeamId then
+		occupant.Sit = false
+		return
+	end
+
+	local desired = if isValidDirection(state.AimDirection) then state.AimDirection.Unit else state.CFrame.LookVector
+	desired = Vector3.new(desired.X, math.clamp(desired.Y, -0.72, 0.78), desired.Z).Unit
+
+	local position = state.CFrame.Position
+	local horizontalDistance = Vector2.new(position.X, position.Z).Magnitude
+	if horizontalDistance > self.Config.Map.WorldBoundary * 0.9 then
+		local inward = Vector3.new(-position.X, desired.Y * 400, -position.Z)
+		if inward.Magnitude > 1 then
+			desired = inward.Unit
+		end
+	end
+
+	local currentLook = state.CFrame.LookVector
+	local alpha = 1 - math.exp(-self.Config.Vehicles.Jet.TurnResponsiveness * deltaTime)
+	local blended = currentLook:Lerp(desired, alpha)
+	local look = if blended.Magnitude > 0.1 then blended.Unit else desired
+
+	local inputFresh = os.clock() - state.LastInputAt <= 0.35
+	local throttle = if inputFresh then state.ControlThrottle else 0
+	local speedAlpha = (throttle + 1) * 0.5
+	local targetSpeed = self.Config.Vehicles.Jet.MinSpeed + (self.Config.Vehicles.Jet.MaxSpeed - self.Config.Vehicles.Jet.MinSpeed) * speedAlpha
+	state.Speed += (targetSpeed - state.Speed) * math.min(1, deltaTime * 1.8)
+
+	local displacement = look * state.Speed * deltaTime
+	local collisionParams = RaycastParams.new()
+	collisionParams.FilterType = Enum.RaycastFilterType.Exclude
+	collisionParams.FilterDescendantsInstances = { state.Model }
+	collisionParams.RespectCanCollide = true
+	local flightCFrame = CFrame.lookAt(position, position + look)
+	if Workspace:Blockcast(flightCFrame, Vector3.new(28, 7, 22), displacement, collisionParams) then
+		self:_destroyVehicle(state, true)
+		return
+	end
+	local newPosition = position + displacement
+	local boundary = self.Config.Map.WorldBoundary
+	newPosition = Vector3.new(
+		math.clamp(newPosition.X, -boundary, boundary),
+		math.clamp(newPosition.Y, self.Config.Map.JetMinAltitude, self.Config.Map.JetMaxAltitude),
+		math.clamp(newPosition.Z, -boundary, boundary)
+	)
+	local steer = if inputFresh then state.ControlSteer else 0
+	local roll = -steer * math.rad(24)
+	state.CFrame = CFrame.lookAt(newPosition, newPosition + look) * CFrame.Angles(0, 0, roll)
+	state.Model:PivotTo(state.CFrame)
+end
+
+function VehicleService:_updateLabel(state)
+	if state.Label and state.Label.Parent then
+		state.Label.Text = string.format("%s  %d HP", state.Type == "Tank" and "坦克" or "战斗机", math.max(0, math.floor(state.Health + 0.5)))
+	end
+end
+
+function VehicleService:_createExplosion(position, radius)
+	local explosion = Instance.new("Explosion")
+	explosion.Position = position
+	explosion.BlastRadius = radius
+	explosion.BlastPressure = 0
+	explosion.DestroyJointRadiusPercent = 0
+	explosion.Parent = Workspace
+end
+
+function VehicleService:_destroyVehicle(state, shouldRespawn)
+	if not state.Alive then
+		return
+	end
+	state.Alive = false
+
+	local occupant = state.Seat.Occupant
+	if occupant then
+		occupant.Sit = false
+	end
+	self:_createExplosion(state.CFrame.Position, state.Type == "Tank" and 18 or 14)
+
+	self.Vehicles[state.Id] = nil
+	local slots = self.SlotVehicles[state.BaseId]
+	if slots and slots[state.Type] == state.Id then
+		slots[state.Type] = nil
+	end
+	state.Model:Destroy()
+
+	if shouldRespawn then
+		local generation = self.Generation
+		local baseId = state.BaseId
+		local vehicleType = state.Type
+		task.delay(self.Config.Vehicles.RespawnSeconds, function()
+			if self.Generation == generation and self.MapService.Runtime and self.MapService.Runtime.Parent then
+				self:_spawnSlot(baseId, vehicleType)
+			end
+		end)
+	end
+end
+
+function VehicleService:_damageState(state, damage)
+	if not state.Alive or not isFiniteNumber(damage) or damage <= 0 then
+		return false
+	end
+	state.Health = math.max(0, state.Health - damage)
+	state.Model:SetAttribute("Health", state.Health)
+	self:_updateLabel(state)
+	if state.Health <= 0 then
+		self:_destroyVehicle(state, true)
+	end
+	return true
+end
+
+function VehicleService:DamageFromPart(part, damage, attackerTeamId, _attackerPlayer)
+	local current = part
+	local vehicleId = nil
+	while current and current ~= Workspace do
+		local candidate = current:GetAttribute("VehicleId")
+		if typeof(candidate) == "string" then
+			vehicleId = candidate
+			break
+		end
+		current = current.Parent
+	end
+
+	if not vehicleId then
+		return false
+	end
+	local state = self.Vehicles[vehicleId]
+	if not state or state.TeamId == attackerTeamId then
+		return false
+	end
+	return self:_damageState(state, damage)
+end
+
+function VehicleService:_damagePlayer(attacker, targetHumanoid, damage)
+	local targetCharacter = targetHumanoid.Parent
+	local targetPlayer = targetCharacter and Players:GetPlayerFromCharacter(targetCharacter)
+	if not targetPlayer or targetPlayer == attacker then
+		return false, false
+	end
+	if self.TeamService:GetTeamId(targetPlayer) == self.TeamService:GetTeamId(attacker) then
+		return false, false
+	end
+	local healthBefore = targetHumanoid.Health
+	if healthBefore <= 0 then
+		return false, false
+	end
+	targetHumanoid:TakeDamage(damage)
+	local hit = targetHumanoid.Health < healthBefore
+	local killed = hit and targetHumanoid.Health <= 0
+	if killed then
+		attacker:SetAttribute("Kills", (attacker:GetAttribute("Kills") or 0) + 1)
+	end
+	return hit, killed
+end
+
+function VehicleService:_raycast(state, direction, range)
+	local origin = state.Muzzle.Position
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = { state.Model }
+	params.IgnoreWater = true
+	local result = Workspace:Raycast(origin, direction.Unit * range, params)
+	return origin, result, if result then result.Position else origin + direction.Unit * range
+end
+
+function VehicleService:_fireTank(player, state)
+	local config = self.Config.Vehicles.Tank
+	local direction = state.AimDirection
+	local origin, result, hitPosition = self:_raycast(state, direction, config.Range)
+	self:_createExplosion(hitPosition, config.BlastRadius)
+
+	local confirmed = false
+	local killedAny = false
+	local attackerTeamId = state.TeamId
+	for _, targetPlayer in Players:GetPlayers() do
+		if targetPlayer ~= player and self.TeamService:GetTeamId(targetPlayer) ~= attackerTeamId then
+			local character = targetPlayer.Character
+			local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+			local root = character and character:FindFirstChild("HumanoidRootPart")
+			if humanoid and root and root:IsA("BasePart") and humanoid.Health > 0 then
+				local distance = (root.Position - hitPosition).Magnitude
+				if distance <= config.BlastRadius then
+					local falloff = 1 - (distance / config.BlastRadius) * 0.45
+					local hit, killed = self:_damagePlayer(player, humanoid, config.Damage * falloff)
+					confirmed = confirmed or hit
+					killedAny = killedAny or killed
+				end
+			end
+		end
+	end
+
+	local vehicleTargets = {}
+	for _, otherState in self.Vehicles do
+		if otherState ~= state and otherState.TeamId ~= attackerTeamId and otherState.Alive and (otherState.CFrame.Position - hitPosition).Magnitude <= config.BlastRadius then
+			table.insert(vehicleTargets, otherState)
+		end
+	end
+	for _, otherState in vehicleTargets do
+		confirmed = self:_damageState(otherState, config.VehicleDamage) or confirmed
+	end
+
+	self.Remotes.ShotFX:FireAllClients(origin, hitPosition, attackerTeamId, "Tank")
+	if confirmed then
+		self.Remotes.HitConfirm:FireClient(player, killedAny)
+	end
+	return result
+end
+
+function VehicleService:_fireJet(player, state)
+	local config = self.Config.Vehicles.Jet
+	local direction = state.CFrame.LookVector
+	local origin, result, hitPosition = self:_raycast(state, direction, config.Range)
+	local confirmed = false
+	local killed = false
+	if result then
+		local hitModel = result.Instance:FindFirstAncestorOfClass("Model")
+		local targetHumanoid = hitModel and hitModel:FindFirstChildOfClass("Humanoid")
+		if targetHumanoid then
+			confirmed, killed = self:_damagePlayer(player, targetHumanoid, config.Damage)
+		else
+			confirmed = self:DamageFromPart(result.Instance, config.VehicleDamage, state.TeamId, player)
+		end
+	end
+	self.Remotes.ShotFX:FireAllClients(origin, hitPosition, state.TeamId, "Jet")
+	if confirmed then
+		self.Remotes.HitConfirm:FireClient(player, killed)
+	end
+end
+
+function VehicleService:_onAim(player, direction, throttle, steer)
+	if not isValidDirection(direction) then
+		return
+	end
+	if not isFiniteNumber(throttle) or not isFiniteNumber(steer) then
+		return
+	end
+	local state = self:_stateForPlayer(player)
+	if state then
+		local now = os.clock()
+		if now - state.LastAimAt < 0.02 then
+			return
+		end
+		state.LastAimAt = now
+		state.LastInputAt = now
+		state.AimDirection = direction.Unit
+		state.ControlThrottle = math.clamp(throttle, -1, 1)
+		state.ControlSteer = math.clamp(steer, -1, 1)
+	end
+end
+
+function VehicleService:_onFire(player, direction)
+	local state = self:_stateForPlayer(player)
+	if not state then
+		return
+	end
+	if isValidDirection(direction) then
+		state.AimDirection = direction.Unit
+	end
+
+	local now = os.clock()
+	local interval = if state.Type == "Tank" then self.Config.Vehicles.Tank.FireInterval else self.Config.Vehicles.Jet.FireInterval
+	if now - state.LastFireAt < interval then
+		return
+	end
+	state.LastFireAt = now
+	if state.Type == "Tank" then
+		self:_fireTank(player, state)
+	else
+		self:_fireJet(player, state)
+	end
+end
+
+function VehicleService:ResetAll()
+	self.Generation += 1
+	local existing = {}
+	for _, state in self.Vehicles do
+		table.insert(existing, state)
+	end
+	for _, state in existing do
+		self:_destroyVehicle(state, false)
+	end
+	self.Vehicles = {}
+	self.SlotVehicles = {}
+
+	for baseId in self.MapService:GetBases() do
+		self:_spawnSlot(baseId, "Tank")
+		self:_spawnSlot(baseId, "Jet")
+	end
+end
+
+function VehicleService:Start()
+	if self.Started then
+		return
+	end
+	self.Started = true
+	self:ResetAll()
+
+	self.Remotes.VehicleAim.OnServerEvent:Connect(function(player, direction, throttle, steer)
+		self:_onAim(player, direction, throttle, steer)
+	end)
+	self.Remotes.VehicleFire.OnServerEvent:Connect(function(player, direction)
+		self:_onFire(player, direction)
+	end)
+	self.Remotes.ExitVehicle.OnServerEvent:Connect(function(player)
+		local state = self:_stateForPlayer(player)
+		if state and state.Seat.Occupant then
+			state.Seat.Occupant.Sit = false
+		end
+	end)
+
+	RunService.Heartbeat:Connect(function(deltaTime)
+		for _, state in self.Vehicles do
+			if state.Alive then
+				if state.Type == "Tank" then
+					self:_updateTank(state, deltaTime)
+				else
+					self:_updateJet(state, deltaTime)
+				end
+			end
+		end
+	end)
+end
+
+return VehicleService
+]]></ProtectedString>
+						<string name="ScriptGuid">{843D5B86-05F1-4706-8414-E1B4A001FA25}</string>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">VehicleService</string>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003cc</UniqueId>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="ServerStorage" referent="RBX6E539ED4D2FF4C1DAEB1E59F31F410DA">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServerStorage</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003b6</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="HttpService" referent="RBXDDB43E5F401242AA902B2E55228F7F78">
+		<Properties>
+			<bool name="HttpEnabled">false</bool>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">HttpService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003bb</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="Lighting" referent="RBX8DF29ACDE0C54895AE6C7EEBE3E6D8DD">
+		<Properties>
+			<Color3 name="Ambient">
+				<R>0.5</R>
+				<G>0.5</G>
+				<B>0.5</B>
+			</Color3>
+			<float name="Brightness">1</float>
+			<Color3 name="ColorShift_Bottom">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<Color3 name="ColorShift_Top">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<float name="EnvironmentDiffuseScale">0</float>
+			<float name="EnvironmentSpecularScale">0</float>
+			<float name="ExposureCompensation">0</float>
+			<token name="ExtendLightRangeTo120">0</token>
+			<Color3 name="FogColor">
+				<R>0.75</R>
+				<G>0.75</G>
+				<B>0.75</B>
+			</Color3>
+			<float name="FogEnd">100000</float>
+			<float name="FogStart">0</float>
+			<float name="GeographicLatitude">41.7332993</float>
+			<bool name="GlobalShadows">false</bool>
+			<token name="LightingStyle">1</token>
+			<Color3 name="OutdoorAmbient">
+				<R>0.5</R>
+				<G>0.5</G>
+				<B>0.5</B>
+			</Color3>
+			<bool name="Outlines">true</bool>
+			<bool name="PrioritizeLightingQuality">false</bool>
+			<float name="ShadowSoftness">0.5</float>
+			<token name="Technology">2</token>
+			<string name="TimeOfDay">14:00:00</string>
+			<BinaryString name="AttributesSerialize">AQAAACYAAABSQlhfTGlnaHRpbmdUZWNobm9sb2d5VW5pZmllZE1pZ3JhdGlvbgMB</BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Lighting</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003ec</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoService" referent="RBX093ACAB586CA4E82A2044D78DF331433">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003ef</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="LodDataService" referent="RBXC7FFDF25CDFB4796A9AB0B14290D9277">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">LodDataService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d3343000003f0</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="TestService" referent="RBXDCA954B7EBA54EBAB45F49AF66FA5FA8">
+		<Properties>
+			<bool name="AutoRuns">true</bool>
+			<string name="Description"></string>
+			<bool name="ExecuteWithStudioRun">false</bool>
+			<bool name="IsPhysicsEnvironmentalThrottled">true</bool>
+			<bool name="IsSleepAllowed">true</bool>
+			<int name="NumberOfPlayers">0</int>
+			<double name="SimulateSecondsLag">0</double>
+			<bool name="ThrottlePhysicsToRealtime">true</bool>
+			<double name="Timeout">10</double>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">TestService</string>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">4c3d2499bc0bf1550a6d334300000679</UniqueId>
+		</Properties>
+	</Item>
+	<SharedStrings>
+		<SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
+	</SharedStrings>
+</roblox>

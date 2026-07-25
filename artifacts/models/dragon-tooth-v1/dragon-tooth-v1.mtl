@@ -1,0 +1,12 @@
+# Blender 5.2.0 LTS MTL File: 'dragon-tooth-v1.blend'
+# www.blender.org
+
+newmtl DragonTooth_Atlas
+Ns 144.399994
+Ka 0.080000 0.080000 0.080000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 3
+map_Kd dragon-tooth-v1-albedo.png
+map_d dragon-tooth-v1-albedo.png

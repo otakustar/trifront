@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "sourceCatalogSha256": "24A283E481D5F6B0BB675DB2E2625CD7741318461043FF95278ADD7AFEAB4DD0",
+  "assets": [
+    {
+      "slot": "AMBIENT",
+      "sourceFile": "artifacts/audio/trifront_ambient_frontline.wav",
+      "sourceSha256": "366BC6D625E1481951A747D59FB846C4F874A418F6CD048E9D38173D31D95A5D",
+      "assetId": ""
+    },
+    {
+      "slot": "COMBAT",
+      "sourceFile": "artifacts/audio/trifront_combat_vector.wav",
+      "sourceSha256": "C84356845936BD92EE3AB1DE40415DDA1C15E6733045A2323F3BF497A708DC8A",
+      "assetId": ""
+    },
+    {
+      "slot": "VICTORY",
+      "sourceFile": "artifacts/audio/trifront_victory_signal.wav",
+      "sourceSha256": "0FD4F730516B7182807EAE50F484FE7DFDC9D8F624F8E0907F0984DAB9447FCE",
+      "assetId": ""
+    },
+    {
+      "slot": "CLEAR",
+      "sourceFile": "artifacts/audio/trifront_ambience_clear.wav",
+      "sourceSha256": "77983F1332A00AA90927F7B27CC10F52A80479E39B2A10255CC30A3342C7AFFD",
+      "assetId": ""
+    },
+    {
+      "slot": "OVERCAST",
+      "sourceFile": "artifacts/audio/trifront_ambience_overcast.wav",
+      "sourceSha256": "F5634CE75626916529C78AE093A5461EF19131F9F7D0299C5689A11502806F01",
+      "assetId": ""
+    },
+    {
+      "slot": "DUST_FRONT",
+      "sourceFile": "artifacts/audio/trifront_ambience_dust_front.wav",
+      "sourceSha256": "710A225647A1F3FE588AA1E2586E447B32B21DD177CE5E19B7709B64CA17AB1A",
+      "assetId": ""
+    },
+    {
+      "slot": "TANK_ENGINE",
+      "sourceFile": "artifacts/audio/trifront_vehicle_tank_engine.wav",
+      "sourceSha256": "34C7EF9B1A4F3FF97A90D6D5E74CC1F94307F8BF655B6560E7D8DAD7E4B4D2D6",
+      "assetId": ""
+    },
+    {
+      "slot": "JET_ENGINE",
+      "sourceFile": "artifacts/audio/trifront_vehicle_jet_engine.wav",
+      "sourceSha256": "0E5B4A8097CC1B957E6242A905D4FEA73CD50F3F380A721B02ECB1E730BB8265",
+      "assetId": ""
+    },
+    {
+      "slot": "JET_AFTERBURNER",
+      "sourceFile": "artifacts/audio/trifront_vehicle_jet_afterburner.wav",
+      "sourceSha256": "1A04DB24AC4F3A0B3CAF427536F9D53423F7EF9FC91FC306301E50F91E2E6541",
+      "assetId": ""
+    },
+    {
+      "slot": "RIFLE_SHOT",
+      "sourceFile": "artifacts/audio/trifront_sfx_rifle_shot.wav",
+      "sourceSha256": "9AE7804C8D5A93B2E7031CE2F47F6E4798B5E4B7F546175BCEF5E949FE88CDE5",
+      "assetId": ""
+    },
+    {
+      "slot": "TANK_SHOT",
+      "sourceFile": "artifacts/audio/trifront_sfx_tank_shot.wav",
+      "sourceSha256": "B67C2CAF91475C79EAC022DAA1AA7714BBEB595DC4476D891356DB8231482C83",
+      "assetId": ""
+    },
+    {
+      "slot": "JET_SHOT",
+      "sourceFile": "artifacts/audio/trifront_sfx_jet_shot.wav",
+      "sourceSha256": "D46CEEA9853CF209502B593391B3F68116609BF4F2026E14C3A5CE52EF697E5C",
+      "assetId": ""
+    },
+    {
+      "slot": "FRAG_EXPLOSION",
+      "sourceFile": "artifacts/audio/trifront_sfx_frag_explosion.wav",
+      "sourceSha256": "CE19BC8005CC1827073BC2157B4D4EB643FCFE0F1A542F977F219DFA3E2BFBDC",
+      "assetId": ""
+    },
+    {
+      "slot": "VEHICLE_EXPLOSION",
+      "sourceFile": "artifacts/audio/trifront_sfx_vehicle_explosion.wav",
+      "sourceSha256": "AA1C2A8619FB4D2901BFBF26305327BF2A489DCEF734C0A4B1E55C0E1248FB34",
+      "assetId": ""
+    },
+    {
+      "slot": "REVIVE_COMPLETE",
+      "sourceFile": "artifacts/audio/trifront_sfx_revive_complete.wav",
+      "sourceSha256": "0A6D2F48C50A4761FC2209949F792522D32D8DAA7221618EDB67DEDC582386D5",
+      "assetId": ""
+    },
+    {
+      "slot": "BASE_CAPTURE",
+      "sourceFile": "artifacts/audio/trifront_sfx_base_capture.wav",
+      "sourceSha256": "F5F34ACE6638536B89A4A79EA9A2462E9AAD9F861A466F79C01ED9D900A9205D",
+      "assetId": ""
+    }
+  ]
+}

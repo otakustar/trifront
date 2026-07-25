@@ -1,0 +1,22 @@
+local SquadSpec = require("../src/shared/SquadSpec")
+
+assert(SquadSpec.Version == 1, "squad version mismatch")
+assert(SquadSpec.MaxMembers == 4, "squad member cap mismatch")
+assert(SquadSpec.Deploy.EnemyRadius > 0 and #SquadSpec.Deploy.SpawnOffsets == 4, "deploy geometry mismatch")
+assert(SquadSpec.Key(2, 3) == "T2-S3", "squad key mismatch")
+assert(SquadSpec.Key(0, 1) == nil, "invalid team accepted")
+assert(SquadSpec.IsValidUserId(42), "positive user id rejected")
+assert(SquadSpec.IsValidUserId(-42), "Studio user id rejected")
+assert(not SquadSpec.IsValidUserId(0), "zero user id accepted")
+assert(not SquadSpec.IsValidUserId(1.5), "fractional user id accepted")
+assert(not SquadSpec.IsValidUserId(math.huge), "infinite user id accepted")
+assert(not SquadSpec.IsValidUserId(9007199254740992), "unsafe integer user id accepted")
+
+local assignments = SquadSpec.BuildAssignments(2, { 9, -3, 4, 1, 7 })
+assert(assignments[-3].Key == "T2-S1" and assignments[-3].Slot == 1 and assignments[-3].Leader, "sorted leader mismatch")
+assert(assignments[7].Key == "T2-S1" and assignments[7].Slot == 4 and not assignments[7].Leader, "first squad tail mismatch")
+assert(assignments[9].Key == "T2-S2" and assignments[9].Slot == 1 and assignments[9].Leader, "second squad leader mismatch")
+assert(SquadSpec.IsUnderFire(10, 12), "recent damage accepted as safe")
+assert(not SquadSpec.IsUnderFire(10, 16), "expired combat window rejected")
+
+print("SQUAD_SPEC_OK max=4 assignments=5 squads=2")
